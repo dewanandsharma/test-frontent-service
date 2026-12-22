@@ -1,275 +1,713 @@
 <!doctype html>
 <html lang="en">
-
- <head>
+  <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="robots" content="index, follow" />
-    <meta name="theme-color" content="#306EE0" />
+    <meta
+      name="robots"
+      content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+    />
+    <meta name="theme-color" content="#060b19" />
+    <meta name="author" content="Ankush Infotech" />
 
-    <title>AnkushInfotech Blog | Web Design, Software & SEO Insights</title>
-    <meta name="description" content="Explore the AnkushInfotech blog for expert articles on web design trends, software development best practices, and powerful SEO strategies to grow your business." />
-    <meta name="keywords" content="AnkushInfotech blog, web design articles, software development insights, SEO tips, digital marketing blog, Mumbai IT blog" />
-    <link rel="canonical" href="https://www.ankushinfotech.com/blog/blog" />
+    <title>
+      Ankush Infotech Blog | Web Design, Software &amp; SEO Insights
+    </title>
+    <meta
+      name="description"
+      content="Explore the Ankush Infotech blog for practical articles on web design trends, custom software development, mobile apps, and SEO strategies for businesses in Mumbai, Maharashtra, and India. Call +91 7977114561."
+    />
+    <meta
+      name="keywords"
+      content="Ankush Infotech blog, web design articles, software development insights, SEO tips, digital marketing blog, Mumbai IT blog"
+    />
 
+    <!-- Canonical & Hreflang -->
+    <link rel="canonical" href="https://ankushinfotech.com/blog/blog" />
+    <link
+      rel="alternate"
+      hreflang="en-in"
+      href="https://ankushinfotech.com/blog/blog"
+    />
+    <link
+      rel="alternate"
+      hreflang="en"
+      href="https://ankushinfotech.com/blog/blog"
+    />
+    <link
+      rel="alternate"
+      hreflang="x-default"
+      href="https://ankushinfotech.com/blog/blog"
+    />
+
+    <!-- Open Graph -->
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://www.ankushinfotech.com/blog/blog" />
-    <meta property="og:title" content="AnkushInfotech Blog | Tech & Digital Marketing Insights" />
-    <meta property="og:description" content="Expert articles on web development and SEO strategies from AnkushInfotech." />
-    <meta property="og:image" content="https://www.ankushinfotech.com/assets/img/blog-social-share.jpg" />
+    <meta property="og:site_name" content="Ankush Infotech" />
+    <meta property="og:url" content="https://ankushinfotech.com/blog/blog" />
+    <meta
+      property="og:title"
+      content="Ankush Infotech Blog | Tech &amp; Digital Marketing Insights"
+    />
+    <meta
+      property="og:description"
+      content="Practical articles on freelance blogging, web design, custom software engineering, and SEO strategies from Ankush Infotech."
+    />
+    <meta
+      property="og:image"
+      content="https://ankushinfotech.com/assets/img/AIT.png"
+    />
     <meta property="og:locale" content="en_IN" />
+
+    <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:site" content="@AnkushInfoTech" />
-    <meta name="twitter:image" content="https://www.ankushinfotech.com/assets/img/blog-social-share.jpg" />
+    <meta
+      name="twitter:title"
+      content="Ankush Infotech Blog | Tech &amp; Digital Marketing Insights"
+    />
+    <meta
+      name="twitter:description"
+      content="Articles on web design trends, custom software development, and SEO strategies."
+    />
+    <meta
+      name="twitter:image"
+      content="https://ankushinfotech.com/assets/img/AIT.png"
+    />
 
+    <!-- Geo Tags -->
+    <meta name="geo.region" content="IN-MH" />
+    <meta name="geo.placename" content="Mumbai, Maharashtra, India" />
+    <meta name="geo.position" content="19.2045;72.8376" />
+    <meta name="ICBM" content="19.2045, 72.8376" />
 
-    <link rel="icon" href="https://www.ankushinfotech.com/assets/img/AIT.png" />
+    <!-- Icons -->
+    <link rel="icon" type="image/png" href="../assets/img/AIT.png" />
+    <link rel="apple-touch-icon" href="../assets/img/AIT.png" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Ankush Infotech" />
 
+    <!-- Fonts & Icons -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-   <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&family=Poppins:wght@400;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
+    <link rel="preconnect" href="https://www.googletagmanager.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Poppins:wght@400;500;600;700;800&family=Roboto:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+      rel="stylesheet"
+    />
 
-    <link href="../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet" />
-    <link href="../assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet" />
-    <link href="../assets/vendor/aos/aos.css" rel="stylesheet" />
-    <link href="../assets/vendor/fontawesome-free/css/all.min.css" rel="stylesheet" />
-    <link href="../assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet" />
-    <link href="../assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet" />
-    <link href="../assets/css/main.css" rel="stylesheet" />
+    <!-- Google Consent Mode v2 & Analytics (GA4) -->
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-ZJV3V687JX"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("consent", "default", {
+        ad_storage: "denied",
+        ad_user_data: "denied",
+        ad_personalization: "denied",
+        analytics_storage: "denied",
+        wait_for_update: 500,
+      });
+      gtag("js", new Date());
+      gtag("config", "G-ZJV3V687JX");
+    </script>
 
+    <!-- Google AdSense -->
+    <script
+      async
+      src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9332831795685304"
+      crossorigin="anonymous"
+    ></script>
+    <meta name="google-adsense-account" content="ca-pub-9332831795685304" />
+
+    <!-- Deep Technical SEO Structured Data: WebPage + BreadcrumbList + Blog & BlogPosting -->
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "Blog",
-        "name": "AnkushInfotech Blog",
-        "description": "Expert articles and insights on web design, software development, and SEO.",
-        "url": "https://www.ankushinfotech.com/blog/blog",
-        "publisher": {
-          "@type": "Organization",
-          "name": "AnkushInfotech",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.ankushinfotech.com/assets/img/AIT.png"
-          }
-        },
-        "blogPost": [
+        "@graph": [
           {
-            "@type": "BlogPosting",
-            "headline": "Mastering Responsive Web Design: A Freelancer's Guide",
-            "url": "https://www.ankushinfotech.com/blog/responsive-web-design-guide",
-            "datePublished": "2025-07-20",
-            "author": { "@type": "Person", "name": "Ankush Sharma" }
+            "@type": "WebPage",
+            "@id": "https://ankushinfotech.com/blog/blog#webpage",
+            "url": "https://ankushinfotech.com/blog/blog",
+            "name": "Ankush Infotech Blog | Web Design, Software & SEO Insights",
+            "description": "Articles covering web design, custom software development, freelance blogging, SEO, and software engineering practices.",
+            "isPartOf": { "@id": "https://ankushinfotech.com/#website" },
+            "about": { "@id": "https://ankushinfotech.com/#organization" },
+            "inLanguage": "en-IN"
           },
           {
-            "@type": "BlogPosting",
-            "headline": "Top SEO Strategies for Freelancers in 2026",
-            "url": "https://www.ankushinfotech.com/blog/seo-strategies-2026",
-            "datePublished": "2026-03-01",
-            "author": { "@type": "Person", "name": "Ankush Sharma" }
+            "@type": "BreadcrumbList",
+            "@id": "https://ankushinfotech.com/blog/blog#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://ankushinfotech.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Blog",
+                "item": "https://ankushinfotech.com/blog/blog"
+              }
+            ]
+          },
+          {
+            "@type": "Blog",
+            "@id": "https://ankushinfotech.com/blog/blog#blog",
+            "name": "Ankush Infotech Blog",
+            "description": "Articles and insights on web design, custom software development, mobile apps, and SEO.",
+            "url": "https://ankushinfotech.com/blog/blog",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Ankush Infotech",
+              "url": "https://ankushinfotech.com/",
+              "logo": {
+                "@type": "ImageObject",
+                "url": "https://ankushinfotech.com/assets/img/AIT.png"
+              }
+            },
+            "blogPost": [
+              {
+                "@type": "BlogPosting",
+                "headline": "Ankush Infotech Mumbai: Web Design, Custom Software Development & SEO",
+                "datePublished": "2026-01-15",
+                "author": { "@type": "Person", "name": "Ankush Sharma" },
+                "publisher": {
+                  "@type": "Organization",
+                  "name": "Ankush Infotech"
+                },
+                "url": "https://ankushinfotech.com/blog/blog#post-overview"
+              },
+              {
+                "@type": "BlogPosting",
+                "headline": "Blog Freelance – Insights and Tips for Freelance Bloggers in 2026",
+                "datePublished": "2026-02-05",
+                "author": { "@type": "Person", "name": "Ankush Sharma" },
+                "publisher": {
+                  "@type": "Organization",
+                  "name": "Ankush Infotech"
+                },
+                "url": "https://ankushinfotech.com/blog/blog#post-freelance-blogger"
+              },
+              {
+                "@type": "BlogPosting",
+                "headline": "SEO Strategies for Small Businesses in 2026",
+                "datePublished": "2026-03-01",
+                "author": { "@type": "Person", "name": "Ankush Sharma" },
+                "publisher": {
+                  "@type": "Organization",
+                  "name": "Ankush Infotech"
+                },
+                "url": "https://ankushinfotech.com/blog/blog#post-seo-small-business"
+              },
+              {
+                "@type": "BlogPosting",
+                "headline": "Modern SEO Techniques Every Business Should Use in 2026",
+                "datePublished": "2026-03-18",
+                "author": { "@type": "Person", "name": "Ankush Sharma" },
+                "publisher": {
+                  "@type": "Organization",
+                  "name": "Ankush Infotech"
+                },
+                "url": "https://ankushinfotech.com/blog/blog#post-modern-seo"
+              },
+              {
+                "@type": "BlogPosting",
+                "headline": "Modern SEO Strategies for Small Businesses in 2026",
+                "datePublished": "2026-04-04",
+                "author": { "@type": "Person", "name": "Ankush Sharma" },
+                "publisher": {
+                  "@type": "Organization",
+                  "name": "Ankush Infotech"
+                },
+                "url": "https://ankushinfotech.com/blog/blog#post-local-seo-strategies"
+              },
+              {
+                "@type": "BlogPosting",
+                "headline": "Modern Web Design Trends for Businesses in 2026",
+                "datePublished": "2026-05-10",
+                "author": { "@type": "Person", "name": "Ankush Sharma" },
+                "publisher": {
+                  "@type": "Organization",
+                  "name": "Ankush Infotech"
+                },
+                "url": "https://ankushinfotech.com/blog/blog#post-web-design-trends"
+              },
+              {
+                "@type": "BlogPosting",
+                "headline": "Life & Skills of a Modern Software Engineer",
+                "datePublished": "2026-06-22",
+                "author": { "@type": "Person", "name": "Ankush Sharma" },
+                "publisher": {
+                  "@type": "Organization",
+                  "name": "Ankush Infotech"
+                },
+                "url": "https://ankushinfotech.com/blog/blog#post-software-engineer"
+              }
+            ]
           }
         ]
       }
     </script>
 
-   
+    <link href="../assets/css/style.css" rel="stylesheet" />
+  </head>
 
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-ZJV3V687JX"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-ZJV3V687JX');
-</script>
-
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9332831795685304" crossorigin="anonymous"></script>
-
-</head>
-
-  <body class="index-page">
-    <!------------------------- Header Section --------------------->
-    <header id="header" class="header sticky-top">
-      <div class="branding d-flex align-items-center">
-        <div
-          class="container position-relative d-flex align-items-center justify-content-between"
-        >
-          <a
-            href="../index.html"
-            class="logo d-flex align-items-center me-auto"
-          >
+  <body oncontextmenu="return false;">
+    <!-- Same Navigation Menu with Fixed Logo -->
+    <nav
+      class="navbar navbar-expand-lg navbar-dark navbar-dark-3d fixed-top"
+      aria-label="Main Navigation"
+    >
+      <div class="container">
+        <a class="brand-lockup" href="../index.html">
+          <div class="brand-logo-box">
             <img
               src="../assets/img/AIT.png"
-              alt="ankushinfotech blog posts and news"
-              class="sitename"
+              alt="Ankush Infotech Software and Website Development Company Logo"
+              onerror="
+                this.style.display = 'none';
+                this.parentElement.innerHTML =
+                  '<span style=\'font-weight:800;color:#306ee0;font-size:1.1rem;\'>AIT</span>';
+              "
             />
-          </a>
-          <nav id="navmenu" class="navmenu">
-            <ul>
-              <li>
-                <a href="../index.html" class="active">Home<br /></a>
-              </li>
+          </div>
+          <div class="brand-text-wrap">
+            <span class="brand-title">Ankush<span>Infotech</span></span>
+            <span class="brand-sub">Web • App • AI • SEO</span>
+          </div>
+        </a>
 
-             <li class="dropdown">
-                <a href="../pages/services.html"
-                  ><span>About Us</span>
-                  <i class="bi bi-chevron-down toggle-dropdown"></i
-                ></a>
-                <ul>
-                  <li><a href="../pages/portfollio.html">Portfollio</a></li>
-              <li><a href="../blog/blog.html">Blog</a></li>
-              <li><a href="../faq.html">FAQ</a></li>
-                </ul>
-              </li>
+        <button
+          class="navbar-toggler border-0 shadow-none"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#blogNav"
+          aria-controls="blogNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
 
-              <!------------------------- Software services Place DropWown---------------------------------->
-              <li class="dropdown">
-                <a href="../pages/services.html"
-                  ><span>services</span>
-                  <i class="bi bi-chevron-down toggle-dropdown"></i
-                ></a>
-                <ul>
-                  <li>
-                    <a
-                      href="../hire-ui-ux-web-design-website-developer-in-maharastra.html"
-                      >Hire UI/UX Designer</a
-                    >
-                  </li>
-                  <li>
-                    <a
-                      href="../hire-freelance-software-development-in-mumbai.html"
-                      >Hire Software Developer</a
-                    >
-                  </li>
-                  <li>
-                    <a href="../freelance-mobile-application-development.html"
-                      >Hire Mobile App Developer</a
-                    >
-                  </li>
-                  <li>
-                    <a href="../hire-freelance-seo-services.html"
-                      >Hire SEO Experts</a
-                    >
-                  </li>
-                  <li>
-                    <a href="../freelancer-digital-marketing.html"
-                      >Hire Digital Marketing</a
-                    >
-                  </li>
-                  <li>
-                    <a
-                      href="../hire-freelance-website-development-navi-mumbai.html"
-                      >Website Development</a
-                    >
-                  </li>
-                  <li><a href="../pages/database.html">technologies</a></li>
-                  <li><a href="../pages/services.html">More Service</a></li>
-                </ul>
-              </li>
-
-              
-<li><a href="../freelancer-IT-service.html">AI Development Services</a></li>
-              <li><a href="../pages/contact.html">Contact Us</a></li>
-            </ul>
-            <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
-          </nav>
-
-          <a
-            class="cta-btn d-none d-sm-block btn btn-outline-primary"
-            href="../admin/login.html"
-            ><i class="bi bi-person"></i
-          ></a>
+        <div class="collapse navbar-collapse" id="blogNav">
+          <ul
+            class="navbar-nav ms-auto align-items-lg-center gap-lg-1 mt-3 mt-lg-0"
+          >
+            <li class="nav-item">
+              <a class="nav-link nav-link-dark" href="../index.html">Home</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link nav-link-dark active dropdown-toggle"
+                href="../pages/about.html"
+                role="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                About Us
+              </a>
+              <ul class="dropdown-menu dropdown-menu-dark-3d">
+                <li>
+                  <a class="dropdown-item" href="../pages/about.html"
+                    >About Ankush Infotech</a
+                  >
+                </li>
+                <li>
+                  <a class="dropdown-item" href="../pages/portfollio.html"
+                    >Portfolio</a
+                  >
+                </li>
+                <li><a class="dropdown-item" href="blog.html">Blog</a></li>
+                <li><a class="dropdown-item" href="../faq.html">FAQ</a></li>
+              </ul>
+            </li>
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link nav-link-dark dropdown-toggle"
+                href="../pages/services.html"
+                role="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                Services
+              </a>
+              <ul class="dropdown-menu dropdown-menu-dark-3d">
+                <li>
+                  <a
+                    class="dropdown-item"
+                    href="../hire-ui-ux-web-design-website-developer-in-maharastra.html"
+                    >UI/UX Designer</a
+                  >
+                </li>
+                <li>
+                  <a
+                    class="dropdown-item"
+                    href="../hire-freelance-software-development-in-mumbai.html"
+                    >Software Development</a
+                  >
+                </li>
+                <li>
+                  <a
+                    class="dropdown-item"
+                    href="../freelance-mobile-application-development.html"
+                    >Mobile App Development</a
+                  >
+                </li>
+                <li>
+                  <a
+                    class="dropdown-item"
+                    href="../hire-freelance-seo-services.html"
+                    >SEO Experts</a
+                  >
+                </li>
+                <li>
+                  <a
+                    class="dropdown-item"
+                    href="../freelancer-digital-marketing.html"
+                    >Digital Marketing</a
+                  >
+                </li>
+                <li>
+                  <a
+                    class="dropdown-item"
+                    href="../hire-freelance-website-development-navi-mumbai.html"
+                    >Website Development</a
+                  >
+                </li>
+                <li>
+                  <a class="dropdown-item" href="../pages/database.html"
+                    >Technologies</a
+                  >
+                </li>
+                <li>
+                  <hr class="dropdown-divider border-secondary opacity-25" />
+                </li>
+                <li>
+                  <a class="dropdown-item" href="../pages/services.html"
+                    >More Services</a
+                  >
+                </li>
+              </ul>
+            </li>
+            <li class="nav-item">
+              <a
+                class="nav-link nav-link-dark"
+                href="../freelancer-IT-service.html"
+                >AI Development Services</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link nav-link-dark" href="../pages/contact.html"
+                >Contact Us</a
+              >
+            </li>
+            <li class="nav-item ms-lg-2 mt-2 mt-lg-0">
+              <a
+                href="../admin/login.html"
+                class="btn btn-outline-info btn-sm rounded-pill px-3"
+                title="Admin Login"
+              >
+                <i class="bi bi-person me-1"></i> Login
+              </a>
+            </li>
+          </ul>
         </div>
       </div>
-    </header>
+    </nav>
 
-    <main class="main">
-      <!------------------------------ Top Image Section ---------------------------->
-      <section id="hero" class="hero section light-background">
-        <img
-          src="../assets/img/blogger/freelancer-website-design.webp"
-          alt="Top Best Blogger Platform for SEO and Content Writing in 2025"
-          style="width: 100%; height: 100vh; object-fit: cover; display: block"
-        />
-
-        <!-- <div class="container position-relative">
-          <div
-            class="welcome position-relative"
-            data-aos="fade-down"
-            data-aos-delay="100"
-          >
-            <h1 style="color: white">Bloggers & Content</h1>
-            <p style="color: white">
-              We provide professional Freelance Website and Software Development
-              Services tailored for businesses, clinics, schools, colleges,
-              institutes, and startups. Our goal is to help organizations grow
-              online with modern, responsive, and secure web solutions. We
-              design websites that are fast, mobile-friendly, and optimized for
-              search engines, ensuring better visibility on Google and improved
-              user engagement. Our services include custom website design,
-              business websites, healthcare websites, school and college
-              portals, institute management systems, and software solutions that
-              simplify daily operations. Every project is built with clean code,
-              strong security, and scalable architecture to support future
-              growth. We focus on user-friendly layouts, clear navigation, and
-              SEO best practices to help your website attract organic traffic
-              and generate quality leads. Whether you need a simple business
-              website, a dynamic web application, or a complete management
-              system, we deliver reliable and affordable solutions that meet
-              your requirements. Our commitment to quality, performance, and
-              customer satisfaction makes us a trusted freelance web and
-              software development partner.
-            </p>
-          </div>
-        </div> -->
-      </section>
-      <!-- /Hero Section -->
-
-      <!-------------------------- Testimonials Section --------------------->
-
-      <!-- /blog Section 0 -->
-
-      <section id="professional-Blogger" style="padding: 40px 0">
-        <div style="max-width: 1200px; margin: auto; padding: 0 15px">
-          <div
-            style="
-              background: #fff;
-              border-radius: 6px;
-              box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
-              padding: 20px;
-            "
-          >
-            <div
-              style="
-                display: flex;
-                flex-wrap: wrap;
-                gap: 20px;
-                align-items: flex-start;
-              "
+    <main id="main-content">
+      <!-- Hero & Top Banner -->
+      <!-- Hero & Top Banner (Inline CSS 50/50 Split) -->
+      <section
+        class="blog-hero-3d"
+        aria-labelledby="blog-hero-heading"
+        style="
+          border-bottom: 0;
+          padding: 6.5rem 0 3.5rem;
+          background:
+            radial-gradient(
+              circle at 80% 20%,
+              rgba(56, 189, 248, 0.14),
+              transparent 45%
+            ),
+            radial-gradient(
+              circle at 18% 15%,
+              rgba(48, 110, 224, 0.22),
+              transparent 50%
+            ),
+            #060b19;
+        "
+      >
+        <div class="container">
+          <nav aria-label="Breadcrumb" class="mb-3">
+            <ol
+              class="breadcrumb mb-0 small"
+              style="--bs-breadcrumb-divider-color: #64748b"
+              itemscope
+              itemtype="https://schema.org/BreadcrumbList"
             >
-              <div style="flex: 1 1 300px; max-width: 400px">
+              <li
+                class="breadcrumb-item"
+                itemprop="itemListElement"
+                itemscope
+                itemtype="https://schema.org/ListItem"
+              >
+                <a
+                  href="../../index.html"
+                  class="text-info text-decoration-none"
+                  style="transition: color 0.25s ease"
+                  onmouseover="this.style.color = '#00d4ff'"
+                  onmouseout="this.style.color = '#0dcaf0'"
+                  itemprop="item"
+                >
+                  <span itemprop="name">Home</span>
+                </a>
+                <meta itemprop="position" content="1" />
+              </li>
+              <li
+                class="breadcrumb-item active text-secondary"
+                aria-current="page"
+                itemprop="itemListElement"
+                itemscope
+                itemtype="https://schema.org/ListItem"
+              >
+                <span itemprop="name">Blog</span>
+                <meta itemprop="position" content="2" />
+              </li>
+            </ol>
+          </nav>
+
+          <div
+            class="row align-items-center g-4"
+            style="display: flex; flex-wrap: wrap; align-items: center"
+          >
+            <!-- Left 50% (col-6 on lg+) -->
+            <div
+              class="col-12 col-lg-6"
+              style="flex: 0 0 100%; max-width: 100%"
+            >
+              <div style="width: 100%">
+                <span
+                  class="topic-badge"
+                  style="
+                    display: inline-block;
+                    padding: 0.35rem 0.85rem;
+                    border-radius: 999px;
+                    background: rgba(56, 189, 248, 0.14);
+                    border: 1px solid rgba(56, 189, 248, 0.3);
+                    color: #00d4ff;
+                    font-size: 0.78rem;
+                    font-weight: 600;
+                    margin-bottom: 0.75rem;
+                  "
+                >
+                  Insights &amp; Guides
+                </span>
+                <h1
+                  id="blog-hero-heading"
+                  class="fw-bold text-white mb-2"
+                  style="
+                    font-size: clamp(1.85rem, 3.8vw, 2.75rem);
+                    line-height: 1.18;
+                  "
+                >
+                  Ankush Infotech <span style="color: #00d4ff">Blog</span>
+                </h1>
+                <p
+                  class="mb-3"
+                  style="color: #cbd5e1; line-height: 1.7; max-width: 56ch"
+                  itemprop="description"
+                >
+                  Practical guides and notes on website design, custom software
+                  development, mobile apps, freelance blogging, and SEO for
+                  businesses in Mumbai, Maharashtra, and across India.
+                </p>
+                <div
+                  class="d-flex flex-wrap gap-2"
+                  role="group"
+                  aria-label="Filter articles by topic"
+                >
+                  <button
+                    type="button"
+                    class="btn btn-info btn-sm rounded-pill px-3 fw-semibold blog-filter-btn"
+                    data-filter="all"
+                    aria-pressed="true"
+                  >
+                    All Articles
+                  </button>
+                  <button
+                    type="button"
+                    class="btn btn-outline-info btn-sm rounded-pill px-3 blog-filter-btn"
+                    data-filter="seo"
+                    aria-pressed="false"
+                  >
+                    SEO &amp; Growth
+                  </button>
+                  <button
+                    type="button"
+                    class="btn btn-outline-info btn-sm rounded-pill px-3 blog-filter-btn"
+                    data-filter="web"
+                    aria-pressed="false"
+                  >
+                    Web &amp; Software
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right 50% (col-6 on lg+) -->
+            <div
+              class="col-12 col-lg-6"
+              style="flex: 0 0 100%; max-width: 100%"
+            >
+              <div
+                class="blog-banner-frame"
+                style="
+                  width: 100%;
+                  aspect-ratio: 16 / 10;
+                  border-radius: 18px;
+                  overflow: hidden;
+                  border: 1px solid rgba(148, 163, 184, 0.18);
+                  background: #0f172a;
+                  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.45);
+                "
+              >
                 <img
-                  src="../assets/img/blogger/freelancer-software-archtecture-blogger.webp"
-                  alt="Blog Freelance - Insights and Tips for Freelance Bloggers in 2026"
+                  src="../../assets/img/blogger/freelancer-website-design.webp"
+                  alt="Freelance website design and development insights at Ankush Infotech"
+                  width="800"
+                  height="500"
+                  decoding="async"
                   style="
                     width: 100%;
-                    max-width: 100%;
-                    min-width: 100%;
-                    height: auto;
+                    height: 100%;
+                    object-fit: cover;
                     display: block;
-                    border-radius: 6px;
+                  "
+                  onerror="
+                    this.closest('.blog-banner-frame').style.display = 'none'
                   "
                 />
               </div>
+            </div>
+          </div>
+        </div>
+      </section>
 
-              <div style="flex: 1 1 500px">
-                <h2 style="margin-top: 0">
-                  AnkushInfoTech Mumbai: Professional Web Design, Custom
-                  Software Development & SEO. Transforming Businesses with
-                  Innovative IT Solutions and Digital Marketing.
+      <!-- Blog Posts Section (Inline CSS + Hover) -->
+      <section
+        class="py-5"
+        style="background-color: var(--bg-base, #060b19)"
+        aria-label="Blog articles"
+      >
+        <div class="container d-flex flex-column gap-4">
+          <!-- Post 0 -->
+          <article
+            id="post-overview"
+            class="blog-post-card"
+            data-category="web"
+            itemscope
+            itemtype="https://schema.org/BlogPosting"
+            style="
+              background: rgba(15, 23, 42, 0.85);
+              border: 1px solid rgba(148, 163, 184, 0.18);
+              border-radius: 18px;
+              padding: 1.5rem;
+              transition:
+                transform 0.25s ease,
+                border-color 0.25s ease,
+                box-shadow 0.25s ease;
+            "
+            onmouseenter="
+              this.style.transform = 'translateY(-4px)';
+              this.style.borderColor = 'rgba(0, 212, 255, 0.55)';
+              this.style.boxShadow = '0 18px 40px rgba(0, 0, 0, 0.45)';
+            "
+            onmouseleave="
+              this.style.transform = 'translateY(0)';
+              this.style.borderColor = 'rgba(148, 163, 184, 0.18)';
+              this.style.boxShadow = 'none';
+            "
+          >
+            <div class="row g-4 align-items-start">
+              <div class="col-md-4">
+                <div
+                  style="
+                    overflow: hidden;
+                    border-radius: 12px;
+                    border: 1px solid rgba(148, 163, 184, 0.15);
+                  "
+                >
+                  <img
+                    src="../../assets/img/blogger/freelancer-software-archtecture-blogger.webp"
+                    alt="Software architecture and web design insights at Ankush Infotech Mumbai"
+                    width="480"
+                    height="300"
+                    loading="lazy"
+                    decoding="async"
+                    class="blog-thumb"
+                    style="
+                      width: 100%;
+                      height: 220px;
+                      object-fit: cover;
+                      display: block;
+                      transition: transform 0.35s ease;
+                    "
+                    onmouseenter="this.style.transform = 'scale(1.04)'"
+                    onmouseleave="this.style.transform = 'scale(1)'"
+                  />
+                </div>
+              </div>
+              <div class="col-md-8">
+                <span
+                  class="topic-badge"
+                  itemprop="articleSection"
+                  style="
+                    display: inline-block;
+                    padding: 0.28rem 0.75rem;
+                    border-radius: 999px;
+                    background: rgba(0, 212, 255, 0.14);
+                    border: 1px solid rgba(0, 212, 255, 0.32);
+                    color: #00d4ff;
+                    font-size: 0.78rem;
+                    font-weight: 600;
+                    margin-bottom: 0.65rem;
+                  "
+                >
+                  Web &amp; Software
+                </span>
+                <h2
+                  itemprop="headline"
+                  class="h4 fw-bold text-white mb-2"
+                  style="line-height: 1.35"
+                >
+                  Ankush Infotech Mumbai: Professional Web Design, Custom
+                  Software Development &amp; SEO
                 </h2>
-
-                <p>
+                <p
+                  itemprop="articleBody"
+                  class="mb-0"
+                  style="color: #cbd5e1; line-height: 1.7"
+                >
                   We provide professional Freelance Website and Software
                   Development Services tailored for businesses, clinics,
                   schools, colleges, institutes, and startups. Our goal is to
@@ -280,82 +718,117 @@
                   services include custom website design, business websites,
                   healthcare websites, school and college portals, institute
                   management systems, and software solutions that simplify daily
-                  operations. Every project is built with clean code, strong
-                  security, and scalable architecture to support future growth.
-                  We focus on user-friendly layouts, clear navigation, and SEO
-                  best practices to help your website attract organic traffic
-                  and generate quality leads. Whether you need a simple business
-                  website, a dynamic web application, or a complete management
-                  system, we deliver reliable and affordable solutions that meet
-                  your requirements. Our commitment to quality, performance, and
-                  customer satisfaction makes us a trusted freelance web and
-                  software development partner.
+                  operations.
                 </p>
               </div>
             </div>
-          </div>
-        </div>
-      </section>
+          </article>
 
-      <!-- /blog Section 1 -->
-
-      <section id="professional-Blogger" style="padding: 40px 0">
-        <div style="max-width: 1200px; margin: auto; padding: 0 15px">
-          <div
+          <!-- Post 1 -->
+          <article
+            id="post-freelance-blogger"
+            class="blog-post-card"
+            data-category="web"
+            itemscope
+            itemtype="https://schema.org/BlogPosting"
             style="
-              background: #fff;
-              border-radius: 6px;
-              box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
-              padding: 20px;
+              background: rgba(15, 23, 42, 0.85);
+              border: 1px solid rgba(148, 163, 184, 0.18);
+              border-radius: 18px;
+              padding: 1.5rem;
+              transition:
+                transform 0.25s ease,
+                border-color 0.25s ease,
+                box-shadow 0.25s ease;
+            "
+            onmouseenter="
+              this.style.transform = 'translateY(-4px)';
+              this.style.borderColor = 'rgba(0, 212, 255, 0.55)';
+              this.style.boxShadow = '0 18px 40px rgba(0, 0, 0, 0.45)';
+            "
+            onmouseleave="
+              this.style.transform = 'translateY(0)';
+              this.style.borderColor = 'rgba(148, 163, 184, 0.18)';
+              this.style.boxShadow = 'none';
             "
           >
-            <div
-              style="
-                display: flex;
-                flex-wrap: wrap;
-                gap: 20px;
-                align-items: flex-start;
-              "
-            >
-              <div style="flex: 1 1 300px; max-width: 400px">
-                <img
-                  src="../assets/img/blogger/website-design.png"
-                  alt="Blog Freelance - Insights and Tips for Freelance Bloggers in 2026"
+            <div class="row g-4 align-items-start">
+              <div class="col-md-4">
+                <div
                   style="
-                    width: 100%;
-                    max-width: 100%;
-                    min-width: 100%;
-                    height: auto;
-                    display: block;
-                    border-radius: 6px;
+                    overflow: hidden;
+                    border-radius: 12px;
+                    border: 1px solid rgba(148, 163, 184, 0.15);
                   "
-                />
+                >
+                  <img
+                    src="../../assets/img/blogger/website-design.png"
+                    alt="Blog Freelance - Insights and Tips for Freelance Bloggers in 2026"
+                    width="480"
+                    height="300"
+                    loading="lazy"
+                    decoding="async"
+                    class="blog-thumb"
+                    style="
+                      width: 100%;
+                      height: 220px;
+                      object-fit: cover;
+                      display: block;
+                      transition: transform 0.35s ease;
+                    "
+                    onmouseenter="this.style.transform = 'scale(1.04)'"
+                    onmouseleave="this.style.transform = 'scale(1)'"
+                  />
+                </div>
               </div>
-
-              <div style="flex: 1 1 500px">
-                <h2 style="margin-top: 0">
-                  Blog Freelance – Insights and Tips for Freelance Bloggers in
-                  2026
+              <div class="col-md-8">
+                <span
+                  class="topic-badge"
+                  itemprop="articleSection"
+                  style="
+                    display: inline-block;
+                    padding: 0.28rem 0.75rem;
+                    border-radius: 999px;
+                    background: rgba(0, 212, 255, 0.14);
+                    border: 1px solid rgba(0, 212, 255, 0.32);
+                    color: #00d4ff;
+                    font-size: 0.78rem;
+                    font-weight: 600;
+                    margin-bottom: 0.65rem;
+                  "
+                >
+                  Freelance &amp; Content
+                </span>
+                <h2
+                  itemprop="headline"
+                  class="h4 fw-bold text-white mb-2"
+                  style="line-height: 1.35"
+                >
+                  Blog Freelance &ndash; Insights and Tips for Freelance
+                  Bloggers in 2026
                 </h2>
-
-                <p>
+                <p
+                  itemprop="description"
+                  style="color: #cbd5e1; line-height: 1.7"
+                >
                   Welcome to the world of freelance blogging in 2026! As a
                   freelance blogger, you have the freedom to create content on
-                  your own terms, but it also comes with its own set of
-                  challenges. Here are some insights and tips to help you
-                  succeed in this dynamic field:
+                  your own terms, alongside practical workflow and positioning
+                  challenges:
                 </p>
-
-                <ul style="padding-left: 18px">
+                <ul
+                  class="ps-3 mb-0"
+                  itemprop="articleBody"
+                  style="color: #cbd5e1; line-height: 1.7"
+                >
                   <li>
                     <strong>Find Your Niche:</strong> Identify a specific area
-                    of interest or expertise that you are passionate about. This
-                    will help you stand out and attract a dedicated audience.
+                    of interest or expertise that helps you attract a dedicated
+                    audience.
                   </li>
                   <li>
                     <strong>Build Your Portfolio:</strong> Create a portfolio of
-                    your best work to showcase your writing skills and
-                    versatility.
+                    your best work to showcase writing skills and versatility.
                   </li>
                   <li>
                     <strong>Network and Collaborate:</strong> Connect with other
@@ -363,1440 +836,1240 @@
                   </li>
                   <li>
                     <strong>Stay Consistent:</strong> Regularly publish
-                    high-quality content to keep your audience engaged.
+                    high-quality content to keep readers engaged.
                   </li>
                   <li>
                     <strong>Market Yourself:</strong> Use social media and
-                    online platforms to promote your work.
+                    search-friendly distribution to promote your work.
                   </li>
                 </ul>
               </div>
             </div>
-          </div>
-        </div>
-      </section>
+          </article>
 
-      <!-- /Testimonials Section 2-->
-
-      <section id="seo-strategy-blog" style="padding: 40px 0">
-        <div style="max-width: 1200px; margin: auto; padding: 0 15px">
-          <div
+          <!-- Post 2 -->
+          <article
+            id="post-seo-small-business"
+            class="blog-post-card"
+            data-category="seo"
+            itemscope
+            itemtype="https://schema.org/BlogPosting"
             style="
-              background: #fff;
-              border-radius: 6px;
-              box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
-              padding: 20px;
+              background: rgba(15, 23, 42, 0.85);
+              border: 1px solid rgba(148, 163, 184, 0.18);
+              border-radius: 18px;
+              padding: 1.5rem;
+              transition:
+                transform 0.25s ease,
+                border-color 0.25s ease,
+                box-shadow 0.25s ease;
+            "
+            onmouseenter="
+              this.style.transform = 'translateY(-4px)';
+              this.style.borderColor = 'rgba(0, 212, 255, 0.55)';
+              this.style.boxShadow = '0 18px 40px rgba(0, 0, 0, 0.45)';
+            "
+            onmouseleave="
+              this.style.transform = 'translateY(0)';
+              this.style.borderColor = 'rgba(148, 163, 184, 0.18)';
+              this.style.boxShadow = 'none';
             "
           >
-            <div
-              style="
-                display: flex;
-                flex-wrap: wrap;
-                gap: 20px;
-                align-items: flex-start;
-              "
-            >
-              <!-- IMAGE COLUMN -->
-              <div style="flex: 1 1 300px; max-width: 400px">
-                <img
-                  src="../assets/img/blogger/software-engineer.png"
-                  alt="SEO Strategies for Small Businesses in 2026"
+            <div class="row g-4 align-items-start">
+              <div class="col-md-4">
+                <div
                   style="
-                    width: 100%;
-                    max-width: 100%;
-                    min-width: 100%;
-                    height: auto;
-                    display: block;
-                    border-radius: 6px;
+                    overflow: hidden;
+                    border-radius: 12px;
+                    border: 1px solid rgba(148, 163, 184, 0.15);
                   "
-                />
+                >
+                  <img
+                    src="../../assets/img/blogger/freelance-image.png"
+                    alt="SEO Strategies for Small Businesses in 2026"
+                    width="480"
+                    height="300"
+                    loading="lazy"
+                    decoding="async"
+                    class="blog-thumb"
+                    style="
+                      width: 100%;
+                      height: 220px;
+                      object-fit: cover;
+                      display: block;
+                      transition: transform 0.35s ease;
+                    "
+                    onmouseenter="this.style.transform = 'scale(1.04)'"
+                    onmouseleave="this.style.transform = 'scale(1)'"
+                  />
+                </div>
               </div>
-
-              <!-- CONTENT COLUMN -->
-              <div style="flex: 1 1 500px">
-                <h2 style="margin-top: 0">
+              <div class="col-md-8">
+                <span
+                  class="topic-badge"
+                  itemprop="articleSection"
+                  style="
+                    display: inline-block;
+                    padding: 0.28rem 0.75rem;
+                    border-radius: 999px;
+                    background: rgba(0, 212, 255, 0.14);
+                    border: 1px solid rgba(0, 212, 255, 0.32);
+                    color: #00d4ff;
+                    font-size: 0.78rem;
+                    font-weight: 600;
+                    margin-bottom: 0.65rem;
+                  "
+                >
+                  SEO &amp; Growth
+                </span>
+                <h2
+                  itemprop="headline"
+                  class="h4 fw-bold text-white mb-2"
+                  style="line-height: 1.35"
+                >
                   SEO Strategies for Small Businesses in 2026
                 </h2>
-
-                <p>
+                <p
+                  itemprop="description"
+                  style="color: #cbd5e1; line-height: 1.7"
+                >
                   Search Engine Optimization continues to evolve, and small
-                  businesses must adapt to stay competitive. In 2026, SEO is no
-                  longer just about keywords — it’s about user experience,
-                  intent, and authority.
+                  businesses must adapt to stay competitive around user
+                  experience, intent, and authority.
                 </p>
-
-                <p><strong>Key Focus Areas:</strong></p>
-
-                <ul style="padding-left: 18px">
+                <ul
+                  class="ps-3 mb-2"
+                  itemprop="articleBody"
+                  style="color: #cbd5e1; line-height: 1.7"
+                >
                   <li>
                     <strong>User Intent Optimization:</strong> Create content
                     that directly answers what users are searching for.
                   </li>
                   <li>
                     <strong>Core Web Vitals:</strong> Ensure your website loads
-                    fast and offers a smooth browsing experience.
+                    fast and offers smooth interaction.
                   </li>
                   <li>
                     <strong>High-Quality Content:</strong> Publish useful,
                     original, and problem-solving articles regularly.
                   </li>
                   <li>
-                    <strong>Local SEO:</strong> Optimize your business for
-                    location-based searches and Google Business profiles.
+                    <strong>Local SEO:</strong> Optimize for location-based
+                    searches and Google Business Profiles.
                   </li>
                   <li>
                     <strong>Authority Building:</strong> Earn backlinks and
                     maintain a credible online presence.
                   </li>
                 </ul>
-
-                <p>
+                <p class="mb-0" style="color: #94a3b8">
                   Businesses that prioritize value and usability will outperform
                   those relying on outdated SEO tricks.
                 </p>
               </div>
             </div>
-          </div>
-        </div>
-      </section>
+          </article>
 
-      <!-- /Testimonials Section 3-->
-
-      <section id="seo-strategy-blog" style="padding: 40px 0">
-        <div style="max-width: 1200px; margin: auto; padding: 0 15px">
-          <div
+          <!-- Post 3 -->
+          <article
+            id="post-modern-seo"
+            class="blog-post-card"
+            data-category="seo"
+            itemscope
+            itemtype="https://schema.org/BlogPosting"
             style="
-              background: #fff;
-              border-radius: 6px;
-              box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
-              padding: 20px;
+              background: rgba(15, 23, 42, 0.85);
+              border: 1px solid rgba(148, 163, 184, 0.18);
+              border-radius: 18px;
+              padding: 1.5rem;
+              transition:
+                transform 0.25s ease,
+                border-color 0.25s ease,
+                box-shadow 0.25s ease;
+            "
+            onmouseenter="
+              this.style.transform = 'translateY(-4px)';
+              this.style.borderColor = 'rgba(0, 212, 255, 0.55)';
+              this.style.boxShadow = '0 18px 40px rgba(0, 0, 0, 0.45)';
+            "
+            onmouseleave="
+              this.style.transform = 'translateY(0)';
+              this.style.borderColor = 'rgba(148, 163, 184, 0.18)';
+              this.style.boxShadow = 'none';
             "
           >
-            <div
-              style="
-                display: flex;
-                flex-wrap: wrap;
-                gap: 20px;
-                align-items: flex-start;
-              "
-            >
-              <!-- IMAGE COLUMN -->
-              <div style="flex: 1 1 300px; max-width: 400px">
-                <img
-                  src="../assets/img/blogger/freelance-image.png"
-                  alt="Freelancer IT Services in 2026"
+            <div class="row g-4 align-items-start">
+              <div class="col-md-4">
+                <div
                   style="
-                    width: 100%;
-                    max-width: 100%;
-                    min-width: 100%;
-                    height: auto;
-                    display: block;
-                    border-radius: 6px;
+                    overflow: hidden;
+                    border-radius: 12px;
+                    border: 1px solid rgba(148, 163, 184, 0.15);
                   "
-                />
+                >
+                  <img
+                    src="../../assets/img/blogger/freelancer-IT.png"
+                    alt="Modern SEO Techniques and Technical Architecture in 2026"
+                    width="480"
+                    height="300"
+                    loading="lazy"
+                    decoding="async"
+                    class="blog-thumb"
+                    style="
+                      width: 100%;
+                      height: 220px;
+                      object-fit: cover;
+                      display: block;
+                      transition: transform 0.35s ease;
+                    "
+                    onmouseenter="this.style.transform = 'scale(1.04)'"
+                    onmouseleave="this.style.transform = 'scale(1)'"
+                  />
+                </div>
               </div>
-
-              <!-- CONTENT COLUMN -->
-              <div style="flex: 1 1 500px">
-                <h2 style="margin-top: 0">
-                  Modern SEO Techniques Every Business Should Use in 2026
+              <div class="col-md-8">
+                <span
+                  class="topic-badge"
+                  itemprop="articleSection"
+                  style="
+                    display: inline-block;
+                    padding: 0.28rem 0.75rem;
+                    border-radius: 999px;
+                    background: rgba(0, 212, 255, 0.14);
+                    border: 1px solid rgba(0, 212, 255, 0.32);
+                    color: #00d4ff;
+                    font-size: 0.78rem;
+                    font-weight: 600;
+                    margin-bottom: 0.65rem;
+                  "
+                >
+                  SEO &amp; Growth
+                </span>
+                <h2
+                  itemprop="headline"
+                  class="h4 fw-bold text-white mb-2"
+                  style="line-height: 1.35"
+                >
+                  Modern SEO Techniques &amp; Technical Architecture in 2026
                 </h2>
-
-                <p>
-                  SEO in 2026 is smarter, more user-centric, and deeply tied to
-                  how people interact with content online. Search engines now
-                  reward websites that deliver real value, exceptional
-                  usability, and trustworthy information.
-                </p>
-
-                <p>
-                  Instead of chasing algorithms, successful businesses focus on
-                  creating meaningful digital experiences that naturally align
-                  with search engine expectations.
-                </p>
-
-                <p><strong>What Matters Most in 2026:</strong></p>
-
-                <ul style="padding-left: 18px">
+                <ul
+                  class="ps-3 mb-0"
+                  itemprop="articleBody"
+                  style="color: #cbd5e1; line-height: 1.7"
+                >
                   <li>
-                    <strong>Search Intent Alignment:</strong> Design content
-                    around what users truly want to learn, solve, or compare.
+                    <strong>Search Intent Alignment:</strong> Map pages to
+                    informational, commercial, and local queries.
                   </li>
                   <li>
                     <strong>Experience-Driven Optimization:</strong> Fast load
-                    times, mobile responsiveness, and intuitive navigation are
-                    critical.
+                    times, mobile responsiveness, and clear navigation.
                   </li>
                   <li>
-                    <strong>Content Depth & Clarity:</strong> Detailed,
-                    well-structured content performs better than thin or generic
-                    pages.
+                    <strong>Content Depth &amp; Clarity:</strong> Detailed,
+                    well-structured guides over thin pages.
                   </li>
                   <li>
-                    <strong>Trust & Credibility Signals:</strong> Authoritative
-                    content, consistent branding, and quality references build
-                    ranking strength.
-                  </li>
-                  <li>
-                    <strong>Local & Personalized Discovery:</strong> Optimizing
-                    for local searches and personalized results drives highly
-                    targeted traffic.
+                    <strong>Trust &amp; Credibility Signals:</strong>
+                    Authoritative references, canonicals, and Schema.org markup.
                   </li>
                 </ul>
-
-                <p>
-                  Businesses that invest in quality, relevance, and user
-                  satisfaction will continue to gain visibility, traffic, and
-                  long-term growth.
-                </p>
               </div>
             </div>
-          </div>
-        </div>
-      </section>
+          </article>
 
-      <!-- /Testimonials Section 4 -->
-
-      <section id="seo-strategy-blog" style="padding: 40px 0">
-        <div style="max-width: 1200px; margin: auto; padding: 0 15px">
-          <div
+          <!-- Post 4 -->
+          <article
+            id="post-local-seo-strategies"
+            class="blog-post-card"
+            data-category="seo"
+            itemscope
+            itemtype="https://schema.org/BlogPosting"
             style="
-              background: #fff;
-              border-radius: 6px;
-              box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
-              padding: 20px;
+              background: rgba(15, 23, 42, 0.85);
+              border: 1px solid rgba(148, 163, 184, 0.18);
+              border-radius: 18px;
+              padding: 1.5rem;
+              transition:
+                transform 0.25s ease,
+                border-color 0.25s ease,
+                box-shadow 0.25s ease;
+            "
+            onmouseenter="
+              this.style.transform = 'translateY(-4px)';
+              this.style.borderColor = 'rgba(0, 212, 255, 0.55)';
+              this.style.boxShadow = '0 18px 40px rgba(0, 0, 0, 0.45)';
+            "
+            onmouseleave="
+              this.style.transform = 'translateY(0)';
+              this.style.borderColor = 'rgba(148, 163, 184, 0.18)';
+              this.style.boxShadow = 'none';
             "
           >
-            <div
-              style="
-                display: flex;
-                flex-wrap: wrap;
-                gap: 20px;
-                align-items: flex-start;
-              "
-            >
-              <!-- IMAGE COLUMN -->
-              <div style="flex: 1 1 300px; max-width: 400px">
-                <img
-                  src="../assets/img/blogger/freelancer-IT.png"
-                  alt="Modern SEO Strategies for Small Businesses"
+            <div class="row g-4 align-items-start">
+              <div class="col-md-4">
+                <div
                   style="
-                    width: 100%;
-                    height: auto;
-                    display: block;
-                    border-radius: 6px;
+                    overflow: hidden;
+                    border-radius: 12px;
+                    border: 1px solid rgba(148, 163, 184, 0.15);
                   "
-                />
+                >
+                  <img
+                    src="../../assets/img/blogger/freelancer-IT-Service.png"
+                    alt="Local SEO and Google Business Profile Optimization for Mumbai Businesses"
+                    width="480"
+                    height="300"
+                    loading="lazy"
+                    decoding="async"
+                    class="blog-thumb"
+                    style="
+                      width: 100%;
+                      height: 220px;
+                      object-fit: cover;
+                      display: block;
+                      transition: transform 0.35s ease;
+                    "
+                    onmouseenter="this.style.transform = 'scale(1.04)'"
+                    onmouseleave="this.style.transform = 'scale(1)'"
+                  />
+                </div>
               </div>
-
-              <!-- CONTENT COLUMN -->
-              <div style="flex: 1 1 500px">
-                <h2 style="margin-top: 0">
-                  Modern SEO Strategies for Small Businesses in 2026
+              <div class="col-md-8">
+                <span
+                  class="topic-badge"
+                  itemprop="articleSection"
+                  style="
+                    display: inline-block;
+                    padding: 0.28rem 0.75rem;
+                    border-radius: 999px;
+                    background: rgba(0, 212, 255, 0.14);
+                    border: 1px solid rgba(0, 212, 255, 0.32);
+                    color: #00d4ff;
+                    font-size: 0.78rem;
+                    font-weight: 600;
+                    margin-bottom: 0.65rem;
+                  "
+                >
+                  SEO &amp; Growth
+                </span>
+                <h2
+                  itemprop="headline"
+                  class="h4 fw-bold text-white mb-2"
+                  style="line-height: 1.35"
+                >
+                  Local SEO &amp; Google Business Profile Playbook for Mumbai
                 </h2>
-
-                <p>
-                  Search Engine Optimization in 2026 is smarter, more
-                  user-focused, and heavily driven by search intent. Small
-                  businesses that embrace these changes can compete effectively,
-                  even against larger brands.
-                </p>
-
-                <p><strong>What Matters Most in 2026:</strong></p>
-
-                <ul style="padding-left: 18px">
+                <ul
+                  class="ps-3 mb-0"
+                  itemprop="articleBody"
+                  style="color: #cbd5e1; line-height: 1.7"
+                >
                   <li>
-                    <strong>Search Intent First:</strong> Focus on solving real
-                    user problems instead of just targeting keywords.
+                    <strong>NAP Consistency:</strong> Match business name,
+                    address, and phone across your site and profiles.
                   </li>
                   <li>
-                    <strong>Page Experience & Speed:</strong> Fast-loading,
-                    mobile- friendly websites are critical for rankings and
-                    engagement.
+                    <strong>Location-Specific Pages:</strong> Build focused
+                    service pages for Mumbai, Navi Mumbai, and Maharashtra.
                   </li>
                   <li>
-                    <strong>Helpful, Authoritative Content:</strong> Publish
-                    content that educates, informs, and builds trust with your
-                    audience.
-                  </li>
-                  <li>
-                    <strong>Local Visibility:</strong> Optimize for local
-                    searches, maps, and business listings to attract nearby
-                    customers.
-                  </li>
-                  <li>
-                    <strong>Credibility & Backlinks:</strong> Build authority
-                    through quality references and a strong digital presence.
+                    <strong>Structured Local Schema:</strong> Implement
+                    Organization and Service microdata cleanly.
                   </li>
                 </ul>
-
-                <p>
-                  Sustainable SEO success now depends on delivering genuine
-                  value, not shortcuts. Businesses that prioritize users will
-                  see long-term growth.
-                </p>
               </div>
             </div>
-          </div>
-        </div>
-      </section>
+          </article>
 
-      <!-- /Testimonials Section 5-->
-
-      <section id="web-design-blog" style="padding: 40px 0">
-        <div style="max-width: 1200px; margin: auto; padding: 0 15px">
-          <div
+          <!-- Post 5 -->
+          <article
+            id="post-web-design-trends"
+            class="blog-post-card"
+            data-category="web"
+            itemscope
+            itemtype="https://schema.org/BlogPosting"
             style="
-              background: #fff;
-              border-radius: 6px;
-              box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
-              padding: 20px;
+              background: rgba(15, 23, 42, 0.85);
+              border: 1px solid rgba(148, 163, 184, 0.18);
+              border-radius: 18px;
+              padding: 1.5rem;
+              transition:
+                transform 0.25s ease,
+                border-color 0.25s ease,
+                box-shadow 0.25s ease;
+            "
+            onmouseenter="
+              this.style.transform = 'translateY(-4px)';
+              this.style.borderColor = 'rgba(0, 212, 255, 0.55)';
+              this.style.boxShadow = '0 18px 40px rgba(0, 0, 0, 0.45)';
+            "
+            onmouseleave="
+              this.style.transform = 'translateY(0)';
+              this.style.borderColor = 'rgba(148, 163, 184, 0.18)';
+              this.style.boxShadow = 'none';
             "
           >
-            <div
-              style="
-                display: flex;
-                flex-wrap: wrap;
-                gap: 20px;
-                align-items: flex-start;
-              "
-            >
-              <!-- IMAGE COLUMN -->
-              <div style="flex: 1 1 300px; max-width: 400px">
-                <img
-                  src="../assets/img/blogger/freelancer-IT-Service.png"
-                  alt="Modern Web Design Trends for Businesses in 2026"
+            <div class="row g-4 align-items-start">
+              <div class="col-md-4">
+                <div
                   style="
-                    width: 100%;
-                    max-width: 100%;
-                    min-width: 100%;
-                    height: auto;
-                    display: block;
-                    border-radius: 6px;
+                    overflow: hidden;
+                    border-radius: 12px;
+                    border: 1px solid rgba(148, 163, 184, 0.15);
                   "
-                />
+                >
+                  <img
+                    src="../../assets/img/blogger/freelancer-website-design.webp"
+                    alt="Modern Web Design Trends for Businesses in 2026"
+                    width="480"
+                    height="300"
+                    loading="lazy"
+                    decoding="async"
+                    class="blog-thumb"
+                    style="
+                      width: 100%;
+                      height: 220px;
+                      object-fit: cover;
+                      display: block;
+                      transition: transform 0.35s ease;
+                    "
+                    onmouseenter="this.style.transform = 'scale(1.04)'"
+                    onmouseleave="this.style.transform = 'scale(1)'"
+                  />
+                </div>
               </div>
-
-              <!-- CONTENT COLUMN -->
-              <div style="flex: 1 1 500px">
-                <h2 style="margin-top: 0">
+              <div class="col-md-8">
+                <span
+                  class="topic-badge"
+                  itemprop="articleSection"
+                  style="
+                    display: inline-block;
+                    padding: 0.28rem 0.75rem;
+                    border-radius: 999px;
+                    background: rgba(0, 212, 255, 0.14);
+                    border: 1px solid rgba(0, 212, 255, 0.32);
+                    color: #00d4ff;
+                    font-size: 0.78rem;
+                    font-weight: 600;
+                    margin-bottom: 0.65rem;
+                  "
+                >
+                  Web &amp; Software
+                </span>
+                <h2
+                  itemprop="headline"
+                  class="h4 fw-bold text-white mb-2"
+                  style="line-height: 1.35"
+                >
                   Modern Web Design Trends for Businesses in 2026
                 </h2>
-
-                <p>
-                  Web design continues to evolve as user expectations grow and
-                  technology advances. In 2026, successful websites are not just
-                  visually appealing — they focus on usability, performance, and
-                  meaningful user experiences.
-                </p>
-
-                <p><strong>Key Design Principles:</strong></p>
-
-                <ul style="padding-left: 18px">
+                <ul
+                  class="ps-3 mb-0"
+                  itemprop="articleBody"
+                  style="color: #cbd5e1; line-height: 1.7"
+                >
                   <li>
-                    <strong>User-Centered Design:</strong> Build layouts that
-                    guide visitors naturally and improve interaction.
+                    <strong>User-Centered Design:</strong> Layouts that guide
+                    visitors naturally and improve interaction.
                   </li>
                   <li>
-                    <strong>Responsive & Mobile-First:</strong> Ensure websites
-                    look and perform perfectly across all devices.
+                    <strong>Responsive &amp; Mobile-First:</strong> Fluid
+                    typography and grids across screens.
                   </li>
                   <li>
-                    <strong>Speed & Performance:</strong> Optimize images,
-                    scripts, and assets for fast loading times.
+                    <strong>Speed &amp; Performance:</strong> Optimized images,
+                    deferred scripts, and clean CSS.
                   </li>
                   <li>
-                    <strong>Clean & Minimal Interfaces:</strong> Use whitespace,
-                    typography, and simple visuals to enhance readability.
-                  </li>
-                  <li>
-                    <strong>Conversion-Focused Layouts:</strong> Design with
-                    clear calls-to-action and user journeys in mind.
+                    <strong>Conversion-Focused Layouts:</strong> Clear CTAs and
+                    accessible contrast.
                   </li>
                 </ul>
-
-                <p>
-                  Businesses that combine aesthetics with functionality will
-                  stand out and create stronger digital impressions in a
-                  competitive online landscape.
-                </p>
               </div>
             </div>
-          </div>
-        </div>
-      </section>
+          </article>
 
-      <!-- /Testimonials Section 6-->
-
-      <section id="software-engineer-blog" style="padding: 40px 0">
-        <div style="max-width: 1200px; margin: auto; padding: 0 15px">
-          <div
+          <!-- Post 6 -->
+          <article
+            id="post-software-engineer"
+            class="blog-post-card"
+            data-category="web"
+            itemscope
+            itemtype="https://schema.org/BlogPosting"
             style="
-              background: #fff;
-              border-radius: 6px;
-              box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
-              padding: 20px;
+              background: rgba(15, 23, 42, 0.85);
+              border: 1px solid rgba(148, 163, 184, 0.18);
+              border-radius: 18px;
+              padding: 1.5rem;
+              transition:
+                transform 0.25s ease,
+                border-color 0.25s ease,
+                box-shadow 0.25s ease;
+            "
+            onmouseenter="
+              this.style.transform = 'translateY(-4px)';
+              this.style.borderColor = 'rgba(0, 212, 255, 0.55)';
+              this.style.boxShadow = '0 18px 40px rgba(0, 0, 0, 0.45)';
+            "
+            onmouseleave="
+              this.style.transform = 'translateY(0)';
+              this.style.borderColor = 'rgba(148, 163, 184, 0.18)';
+              this.style.boxShadow = 'none';
             "
           >
-            <div
-              style="
-                display: flex;
-                flex-wrap: wrap;
-                gap: 20px;
-                align-items: flex-start;
-              "
-            >
-              <!-- IMAGE COLUMN -->
-              <div style="flex: 1 1 300px; max-width: 400px">
-                <img
-                  src="../assets/img/blogger/software-engineer.png"
-                  alt="Modern Software Engineer"
+            <div class="row g-4 align-items-start">
+              <div class="col-md-4">
+                <div
                   style="
-                    width: 100%;
-                    max-width: 100%;
-                    min-width: 100%;
-                    height: auto;
-                    display: block;
-                    border-radius: 6px;
+                    overflow: hidden;
+                    border-radius: 12px;
+                    border: 1px solid rgba(148, 163, 184, 0.15);
                   "
-                />
+                >
+                  <img
+                    src="../../assets/img/blogger/software-engineer.png"
+                    alt="Life and Skills of a Modern Software Engineer"
+                    width="480"
+                    height="300"
+                    loading="lazy"
+                    decoding="async"
+                    class="blog-thumb"
+                    style="
+                      width: 100%;
+                      height: 220px;
+                      object-fit: cover;
+                      display: block;
+                      transition: transform 0.35s ease;
+                    "
+                    onmouseenter="this.style.transform = 'scale(1.04)'"
+                    onmouseleave="this.style.transform = 'scale(1)'"
+                  />
+                </div>
               </div>
-
-              <!-- CONTENT COLUMN -->
-              <div style="flex: 1 1 500px">
-                <h2 style="margin-top: 0">
-                  Life & Skills of a Modern Software Engineer
+              <div class="col-md-8">
+                <span
+                  class="topic-badge"
+                  itemprop="articleSection"
+                  style="
+                    display: inline-block;
+                    padding: 0.28rem 0.75rem;
+                    border-radius: 999px;
+                    background: rgba(0, 212, 255, 0.14);
+                    border: 1px solid rgba(0, 212, 255, 0.32);
+                    color: #00d4ff;
+                    font-size: 0.78rem;
+                    font-weight: 600;
+                    margin-bottom: 0.65rem;
+                  "
+                >
+                  Web &amp; Software
+                </span>
+                <h2
+                  itemprop="headline"
+                  class="h4 fw-bold text-white mb-2"
+                  style="line-height: 1.35"
+                >
+                  Life &amp; Skills of a Modern Software Engineer
                 </h2>
-
-                <p>
-                  Software engineering continues to be one of the most dynamic
-                  and rewarding careers in the tech industry. Modern developers
-                  are expected to go beyond just writing code — they solve
-                  problems, design systems, and create seamless user
-                  experiences.
-                </p>
-
-                <p><strong>Key Areas of Focus:</strong></p>
-
-                <ul style="padding-left: 18px">
+                <ul
+                  class="ps-3 mb-0"
+                  itemprop="articleBody"
+                  style="color: #cbd5e1; line-height: 1.7"
+                >
                   <li>
-                    <strong>Problem Solving:</strong> Writing efficient,
-                    maintainable, and scalable solutions.
+                    <strong>Problem Solving:</strong> Efficient, maintainable,
+                    and scalable engineering.
                   </li>
                   <li>
-                    <strong>Clean Code Practices:</strong> Following standards
-                    and writing readable, structured code.
+                    <strong>Clean Code Practices:</strong> Readable, modular,
+                    and testable implementations.
                   </li>
                   <li>
-                    <strong>System Design:</strong> Building reliable and
-                    performant software architectures.
+                    <strong>System Design:</strong> Reliable APIs, databases,
+                    and deployment workflows.
                   </li>
                   <li>
-                    <strong>Continuous Learning:</strong> Keeping up with
-                    evolving technologies and tools.
-                  </li>
-                  <li>
-                    <strong>Collaboration:</strong> Working effectively within
-                    teams using modern workflows.
+                    <strong>Continuous Learning:</strong> Adapting to AI tooling
+                    and evolving web standards.
                   </li>
                 </ul>
-
-                <p>
-                  Successful software engineers combine technical expertise with
-                  creativity and adaptability to build impactful digital
-                  products.
-                </p>
               </div>
             </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- /Testimonials Section 7-->
-
-      <section id="crm-database-blog" style="padding: 40px 0">
-        <div style="max-width: 1200px; margin: auto; padding: 0 15px">
-          <div
-            style="
-              background: #fff;
-              border-radius: 6px;
-              box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
-              padding: 20px;
-            "
-          >
-            <div
-              style="
-                display: flex;
-                flex-wrap: wrap;
-                gap: 20px;
-                align-items: flex-start;
-              "
-            >
-              <!-- IMAGE COLUMN -->
-              <div style="flex: 1 1 300px; max-width: 400px">
-                <img
-                  src="../assets/img/blogger/multiple-crm-database.webp"
-                  alt="Multiple CRM and Database Management Systems"
-                  style="
-                    width: 100%;
-                    max-width: 100%;
-                    min-width: 100%;
-                    height: auto;
-                    display: block;
-                    border-radius: 6px;
-                  "
-                />
-              </div>
-
-              <!-- CONTENT COLUMN -->
-              <div style="flex: 1 1 500px">
-                <h2 style="margin-top: 0">
-                  Managing Multiple CRM & Database Management Systems
-                </h2>
-
-                <p>
-                  Modern businesses often rely on multiple CRM and database
-                  management systems to handle customer interactions, analytics,
-                  operations, and reporting. While this approach offers
-                  flexibility, it also introduces challenges in data
-                  consistency, integration, and maintenance.
-                </p>
-
-                <p><strong>Key Considerations:</strong></p>
-
-                <ul style="padding-left: 18px">
-                  <li>
-                    <strong>Data Synchronization:</strong> Ensure that customer
-                    and operational data remain consistent across all systems.
-                  </li>
-                  <li>
-                    <strong>System Integration:</strong> Use APIs or middleware
-                    to connect CRMs and databases seamlessly.
-                  </li>
-                  <li>
-                    <strong>Data Security:</strong> Protect sensitive business
-                    and customer information through proper access controls and
-                    encryption.
-                  </li>
-                  <li>
-                    <strong>Performance Optimization:</strong> Monitor queries,
-                    indexing, and server resources to maintain efficiency.
-                  </li>
-                  <li>
-                    <strong>Maintenance & Scalability:</strong> Regular updates
-                    and scalable architecture prevent long-term technical debt.
-                  </li>
-                </ul>
-
-                <p>
-                  Organizations that implement clear data governance policies
-                  and integration strategies can successfully leverage multiple
-                  systems without sacrificing performance or reliability.
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- /Testimonials Section 8-->
-
-      <section id="digital-marketing-blog" style="padding: 40px 0">
-        <div style="max-width: 1200px; margin: auto; padding: 0 15px">
-          <div
-            style="
-              background: #fff;
-              border-radius: 6px;
-              box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
-              padding: 20px;
-            "
-          >
-            <div
-              style="
-                display: flex;
-                flex-wrap: wrap;
-                gap: 20px;
-                align-items: flex-start;
-              "
-            >
-              <!-- IMAGE COLUMN -->
-              <div style="flex: 1 1 300px; max-width: 400px">
-                <img
-                  src="../assets/img/blogger/digital-marketing.webp"
-                  alt="Digital Marketing Strategies"
-                  style="
-                    width: 100%;
-                    max-width: 100%;
-                    min-width: 100%;
-                    height: auto;
-                    display: block;
-                    border-radius: 6px;
-                  "
-                />
-              </div>
-
-              <!-- CONTENT COLUMN -->
-              <div style="flex: 1 1 500px">
-                <h2 style="margin-top: 0">
-                  Digital Marketing Strategies for Modern Businesses
-                </h2>
-
-                <p>
-                  Digital marketing has become essential for businesses aiming
-                  to grow their online presence and reach the right audience.
-                  With rapidly evolving platforms and consumer behavior,
-                  companies must adopt smart, data-driven marketing techniques.
-                </p>
-
-                <p><strong>Key Marketing Channels:</strong></p>
-
-                <ul style="padding-left: 18px">
-                  <li>
-                    <strong>Digital Marketing:</strong> Focus on SEO, paid ads,
-                    and content marketing to drive targeted traffic and generate
-                    leads.
-                  </li>
-                  <li>
-                    <strong>Social Media Marketing:</strong> Leverage platforms
-                    like Facebook, Instagram, and LinkedIn to build brand
-                    awareness, engage audiences, and promote products.
-                  </li>
-                  <li>
-                    <strong>Email Marketing:</strong> Use personalized email
-                    campaigns to nurture leads, retain customers, and increase
-                    conversions.
-                  </li>
-                  <li>
-                    <strong>Content Strategy:</strong> Create valuable and
-                    relevant content that educates, informs, and builds trust
-                    with your audience.
-                  </li>
-                  <li>
-                    <strong>Analytics & Optimization:</strong> Continuously
-                    measure performance and refine campaigns for better ROI.
-                  </li>
-                </ul>
-
-                <p>
-                  Businesses that integrate multiple digital channels and
-                  prioritize customer-centric communication will achieve
-                  stronger growth and long-term success.
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- /Testimonials Section 9-->
-
-      <section id="android-app-blog" style="padding: 40px 0">
-        <div style="max-width: 1200px; margin: auto; padding: 0 15px">
-          <div
-            style="
-              background: #fff;
-              border-radius: 6px;
-              box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
-              padding: 20px;
-            "
-          >
-            <div
-              style="
-                display: flex;
-                flex-wrap: wrap;
-                gap: 20px;
-                align-items: flex-start;
-              "
-            >
-              <!-- IMAGE COLUMN -->
-              <div style="flex: 1 1 300px; max-width: 400px">
-                <img
-                  src="../assets/img/blogger/android-app-development.webp"
-                  alt="Android Mobile App Development"
-                  style="
-                    width: 100%;
-                    max-width: 100%;
-                    min-width: 100%;
-                    height: auto;
-                    display: block;
-                    border-radius: 6px;
-                  "
-                />
-              </div>
-
-              <!-- CONTENT COLUMN -->
-              <div style="flex: 1 1 500px">
-                <h2 style="margin-top: 0">
-                  Android Mobile App Development in 2026
-                </h2>
-
-                <p>
-                  Android app development continues to grow rapidly as
-                  businesses prioritize mobile-first experiences. In 2026,
-                  successful Android applications are defined by performance,
-                  usability, and seamless user interactions.
-                </p>
-
-                <p><strong>Key Development Priorities:</strong></p>
-
-                <ul style="padding-left: 18px">
-                  <li>
-                    <strong>Modern UI/UX Design:</strong> Create intuitive and
-                    visually appealing interfaces that enhance user engagement.
-                  </li>
-                  <li>
-                    <strong>Performance Optimization:</strong> Ensure apps run
-                    smoothly across a wide range of Android devices.
-                  </li>
-                  <li>
-                    <strong>Security & Privacy:</strong> Implement strong data
-                    protection and secure authentication mechanisms.
-                  </li>
-                  <li>
-                    <strong>Scalability:</strong> Build apps that can handle
-                    growing user bases and evolving features.
-                  </li>
-                  <li>
-                    <strong>Integration & APIs:</strong> Connect apps with cloud
-                    services, payment gateways, and third-party tools.
-                  </li>
-                </ul>
-
-                <p>
-                  Businesses investing in high-quality Android applications gain
-                  competitive advantages through better customer reach, improved
-                  user experience, and stronger brand presence.
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- /Testimonials Section 10-->
-
-      <section id="design-services-blog" style="padding: 40px 0">
-        <div style="max-width: 1200px; margin: auto; padding: 0 15px">
-          <div
-            style="
-              background: #fff;
-              border-radius: 6px;
-              box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
-              padding: 20px;
-            "
-          >
-            <div
-              style="
-                display: flex;
-                flex-wrap: wrap;
-                gap: 20px;
-                align-items: flex-start;
-              "
-            >
-              <!-- IMAGE COLUMN -->
-              <div style="flex: 1 1 300px; max-width: 400px">
-                <img
-                  src="../assets/img/blogger/graphic-design.webp"
-                  alt="Graphic Design and Branding Services"
-                  style="
-                    width: 100%;
-                    max-width: 100%;
-                    min-width: 100%;
-                    height: auto;
-                    display: block;
-                    border-radius: 6px;
-                  "
-                />
-              </div>
-
-              <!-- CONTENT COLUMN -->
-              <div style="flex: 1 1 500px">
-                <h2 style="margin-top: 0">
-                  Graphic Design & Branding Services for Modern Businesses
-                </h2>
-
-                <p>
-                  Strong visual design plays a crucial role in how customers
-                  perceive your brand. From logos to packaging, professional
-                  graphic design helps businesses build trust, recognition, and
-                  a lasting impression.
-                </p>
-
-                <p><strong>Our Key Design Services:</strong></p>
-
-                <ul style="padding-left: 18px">
-                  <li>
-                    <strong>Logo Design:</strong> Create a memorable and unique
-                    brand identity that reflects your business values.
-                  </li>
-                  <li>
-                    <strong>Graphic Design:</strong> Eye-catching visuals for
-                    digital and print materials including banners, social media,
-                    and marketing assets.
-                  </li>
-                  <li>
-                    <strong>Product Design:</strong> Visually appealing and
-                    functional designs that enhance product presentation and
-                    usability.
-                  </li>
-                  <li>
-                    <strong>Print Design:</strong> Professional layouts for
-                    brochures, business cards, flyers, and promotional
-                    materials.
-                  </li>
-                  <li>
-                    <strong>Packaging Design:</strong> Attractive and
-                    brand-aligned packaging that stands out on shelves and
-                    influences buying decisions.
-                  </li>
-                </ul>
-
-                <p>
-                  Investing in high-quality design ensures your brand looks
-                  professional, consistent, and competitive in today's market.
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- /Testimonials Section 11-->
-
-      <section id="video-editing-blog" style="padding: 40px 0">
-        <div style="max-width: 1200px; margin: auto; padding: 0 15px">
-          <div
-            style="
-              background: #fff;
-              border-radius: 6px;
-              box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
-              padding: 20px;
-            "
-          >
-            <div
-              style="
-                display: flex;
-                flex-wrap: wrap;
-                gap: 20px;
-                align-items: flex-start;
-              "
-            >
-              <!-- IMAGE COLUMN -->
-              <div style="flex: 1 1 300px; max-width: 400px">
-                <img
-                  src="../assets/img/blogger/video-editing.webp"
-                  alt="Video Editing Tips for Engaging Content in 2026"
-                  style="
-                    width: 100%;
-                    max-width: 100%;
-                    min-width: 100%;
-                    height: auto;
-                    display: block;
-                    border-radius: 6px;
-                  "
-                />
-              </div>
-
-              <!-- CONTENT COLUMN -->
-              <div style="flex: 1 1 500px">
-                <h2 style="margin-top: 0">
-                  Video Editing Tips for Engaging Content in 2026
-                </h2>
-
-                <p>
-                  Video content continues to dominate digital platforms, making
-                  effective video editing more important than ever. In 2026,
-                  creating engaging videos is not just about cutting clips —
-                  it’s about storytelling, pacing, and visual appeal.
-                </p>
-
-                <p><strong>Key Focus Areas:</strong></p>
-
-                <ul style="padding-left: 18px">
-                  <li>
-                    <strong>Strong Storytelling:</strong> Structure your videos
-                    to capture attention quickly and maintain viewer interest.
-                  </li>
-                  <li>
-                    <strong>Smooth Transitions:</strong> Use clean and natural
-                    transitions to improve the viewing experience.
-                  </li>
-                  <li>
-                    <strong>Audio Quality:</strong> Clear sound and balanced
-                    audio levels significantly enhance video professionalism.
-                  </li>
-                  <li>
-                    <strong>Visual Consistency:</strong> Maintain consistent
-                    colors, fonts, and styles across your videos.
-                  </li>
-                  <li>
-                    <strong>Optimized Length:</strong> Keep videos concise and
-                    platform-appropriate to maximize engagement.
-                  </li>
-                </ul>
-
-                <p>
-                  Creators who focus on clarity, creativity, and viewer
-                  experience will stand out in an increasingly competitive video
-                  landscape.
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- /Blog Section 12-->
-
-      <section id="website-development-blog" style="padding: 40px 0">
-        <div style="max-width: 1200px; margin: auto; padding: 0 15px">
-          <div
-            style="
-              background: #fff;
-              border-radius: 6px;
-              box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
-              padding: 20px;
-            "
-          >
-            <div
-              style="
-                display: flex;
-                flex-wrap: wrap;
-                gap: 20px;
-                align-items: flex-start;
-              "
-            >
-              <!-- IMAGE COLUMN -->
-              <div style="flex: 1 1 300px; max-width: 400px">
-                <img
-                  src="../assets/img/blogger/website-development.webp"
-                  alt="Website Development Static and Dynamic"
-                  style="
-                    width: 100%;
-                    max-width: 100%;
-                    min-width: 100%;
-                    height: auto;
-                    display: block;
-                    border-radius: 6px;
-                  "
-                />
-              </div>
-              <!-- CONTENT COLUMN -->
-              <div style="flex: 1 1 500px">
-                <h2 style="margin-top: 0">
-                  Website Development – Static & Dynamic
-                </h2>
-
-                <p>
-                  Modern websites are generally built as either static or
-                  dynamic, depending on business requirements, functionality,
-                  and scalability. Understanding the difference helps in
-                  choosing the right solution.
-                </p>
-
-                <p><strong>Static Websites:</strong></p>
-                <ul style="padding-left: 18px">
-                  <li>Content remains fixed unless manually updated.</li>
-                  <li>Faster loading and simpler architecture.</li>
-                  <li>
-                    Ideal for portfolios, landing pages, and small business
-                    sites.
-                  </li>
-                  <li>Lower development and hosting costs.</li>
-                </ul>
-
-                <p><strong>Dynamic Websites:</strong></p>
-                <ul style="padding-left: 18px">
-                  <li>Content updates automatically using databases.</li>
-                  <li>Supports user interaction and personalization.</li>
-                  <li>
-                    Required for dashboards, e-commerce, and web applications.
-                  </li>
-                  <li>Highly scalable and feature-rich.</li>
-                </ul>
-
-                <p>
-                  Choosing between static and dynamic development depends on
-                  your goals, budget, and future growth plans. Many modern
-                  platforms combine both approaches for optimal performance.
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- /Blog Section 13-->
-
-      <section id="security-blog" style="padding: 40px 0">
-        <div style="max-width: 1200px; margin: auto; padding: 0 15px">
-          <div
-            style="
-              background: #fff;
-              border-radius: 6px;
-              box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
-              padding: 20px;
-            "
-          >
-            <div
-              style="
-                display: flex;
-                flex-wrap: wrap;
-                gap: 20px;
-                align-items: flex-start;
-              "
-            >
-              <!-- IMAGE COLUMN -->
-              <div style="flex: 1 1 300px; max-width: 400px">
-                <img
-                  src="../assets/img/blogger/website-security.webp"
-                  alt="Website Security with SSL and Database Protection"
-                  style="
-                    width: 100%;
-                    max-width: 100%;
-                    min-width: 100%;
-                    height: auto;
-                    display: block;
-                    border-radius: 6px;
-                  "
-                />
-              </div>
-
-              <!-- CONTENT COLUMN -->
-              <div style="flex: 1 1 500px">
-                <h2 style="margin-top: 0">
-                  Securing Your Website with SSL and Database Protection
-                </h2>
-
-                <p>
-                  Website security is no longer optional. Implementing SSL
-                  certificates and protecting your database are critical steps
-                  in safeguarding user data and preventing cyber threats.
-                </p>
-
-                <p><strong>Why SSL Matters:</strong></p>
-
-                <ul style="padding-left: 18px">
-                  <li>
-                    <strong>Encrypted Communication:</strong> SSL ensures data
-                    transmitted between users and servers cannot be intercepted.
-                  </li>
-                  <li>
-                    <strong>User Trust:</strong> HTTPS builds credibility and
-                    improves user confidence.
-                  </li>
-                  <li>
-                    <strong>SEO Benefits:</strong> Secure websites are favored
-                    by search engines.
-                  </li>
-                </ul>
-
-                <p><strong>Database Security Best Practices:</strong></p>
-
-                <ul style="padding-left: 18px">
-                  <li>
-                    <strong>Use Parameterized Queries:</strong> Prevent SQL
-                    injection attacks.
-                  </li>
-                  <li>
-                    <strong>Restrict Access:</strong> Apply least-privilege
-                    principles for database users.
-                  </li>
-                  <li>
-                    <strong>Encrypt Sensitive Data:</strong> Protect credentials
-                    and personal information.
-                  </li>
-                  <li>
-                    <strong>Regular Backups:</strong> Ensure quick recovery from
-                    security incidents.
-                  </li>
-                </ul>
-
-                <p>
-                  Combining SSL encryption with strong database security
-                  significantly reduces vulnerabilities and protects your
-                  application.
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- /Testimonials Section 14-->
-
-      <section id="future-mission-blog" style="padding: 40px 0">
-        <div style="max-width: 1200px; margin: auto; padding: 0 15px">
-          <div
-            style="
-              background: #fff;
-              border-radius: 6px;
-              box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
-              padding: 20px;
-            "
-          >
-            <div
-              style="
-                display: flex;
-                flex-wrap: wrap;
-                gap: 20px;
-                align-items: flex-start;
-              "
-            >
-              <!-- IMAGE COLUMN -->
-              <div style="flex: 1 1 300px; max-width: 400px">
-                <img
-                  src="../assets/img/blogger/future-mission-vision.webp"
-                  alt="Future Mission and Vision"
-                  style="
-                    width: 100%;
-                    max-width: 100%;
-                    min-width: 100%;
-                    height: auto;
-                    display: block;
-                    border-radius: 6px;
-                  "
-                />
-              </div>
-
-              <!-- CONTENT COLUMN -->
-              <div style="flex: 1 1 500px">
-                <h2 style="margin-top: 0">
-                  Future Mission: Building Innovation & Growth
-                </h2>
-
-                <p>
-                  The future belongs to those who continuously learn, adapt, and
-                  innovate. A clear mission and long-term vision help
-                  individuals and businesses stay focused in an ever-changing
-                  digital world.
-                </p>
-
-                <p><strong>Core Principles for the Future:</strong></p>
-
-                <ul style="padding-left: 18px">
-                  <li>
-                    <strong>Continuous Improvement:</strong> Embrace learning
-                    and refine skills to stay relevant.
-                  </li>
-                  <li>
-                    <strong>Technology-Driven Mindset:</strong> Leverage modern
-                    tools and digital solutions for efficiency.
-                  </li>
-                  <li>
-                    <strong>Customer-Centric Approach:</strong> Focus on
-                    delivering real value and meaningful experiences.
-                  </li>
-                  <li>
-                    <strong>Adaptability & Resilience:</strong> Respond
-                    confidently to industry and market changes.
-                  </li>
-                  <li>
-                    <strong>Purpose & Impact:</strong> Align actions with
-                    long-term goals and positive outcomes.
-                  </li>
-                </ul>
-
-                <p>
-                  A strong future mission is not just about success — it’s about
-                  sustainable growth, innovation, and creating lasting impact.
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- /Testimonials Section 15-->
-
-      <section id="seo-strategy-blog" style="padding: 40px 0">
-        <div style="max-width: 1200px; margin: auto; padding: 0 15px">
-          <div
-            style="
-              background: #fff;
-              border-radius: 6px;
-              box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
-              padding: 20px;
-            "
-          >
-            <div
-              style="
-                display: flex;
-                flex-wrap: wrap;
-                gap: 20px;
-                align-items: flex-start;
-              "
-            >
-              <!-- IMAGE COLUMN -->
-              <div style="flex: 1 1 300px; max-width: 400px">
-                <img
-                  src="../assets/img/blogger/seo-strategy.webp"
-                  alt="Future-Proof SEO Strategies for Small Businesses"
-                  style="
-                    width: 100%;
-                    max-width: 100%;
-                    min-width: 100%;
-                    height: auto;
-                    display: block;
-                    border-radius: 6px;
-                  "
-                />
-              </div>
-
-              <!-- CONTENT COLUMN -->
-              <div style="flex: 1 1 500px">
-                <h2 style="margin-top: 0">
-                  Future-Proof SEO: Smart Growth Strategies for Small Businesses
-                  in 2026
-                </h2>
-
-                <p>
-                  SEO in 2026 is driven by intelligence, experience, and trust.
-                  Search engines have become exceptionally good at understanding
-                  user behavior, meaning small businesses must focus on
-                  delivering genuine value rather than chasing shortcuts.
-                </p>
-
-                <p>
-                  Instead of obsessing over rankings alone, successful brands
-                  now build visibility by aligning content, performance, and
-                  credibility.
-                </p>
-
-                <p><strong>What Actually Matters in 2026:</strong></p>
-
-                <ul style="padding-left: 18px">
-                  <li>
-                    <strong>Intent-Driven Content:</strong> Create pages that
-                    solve real problems, answer specific questions, and match
-                    how users think and search.
-                  </li>
-                  <li>
-                    <strong>Experience & Speed:</strong> Fast, responsive
-                    websites with smooth navigation consistently outperform
-                    slower competitors.
-                  </li>
-                  <li>
-                    <strong>Authority & Trust Signals:</strong> Reviews, brand
-                    mentions, and quality backlinks play a major role in search
-                    visibility.
-                  </li>
-                  <li>
-                    <strong>Local Discovery Optimization:</strong> Small
-                    businesses gain significant traffic by refining their
-                    presence for location-based searches and maps.
-                  </li>
-                  <li>
-                    <strong>Consistent Value Creation:</strong> Regularly
-                    publishing useful, original content builds long-term search
-                    momentum.
-                  </li>
-                </ul>
-
-                <p>
-                  Businesses that invest in user satisfaction and credibility
-                  will naturally gain rankings, traffic, and conversions —
-                  without relying on outdated SEO tactics.
-                </p>
-              </div>
-            </div>
-          </div>
+          </article>
         </div>
       </section>
     </main>
 
-    <footer id="footer" class="footer light-background">
-      <div class="container footer-top">
-        <div class="row gy-4">
-          <div class="col-lg-4 col-md-6 footer-about">
-            <a href="../index.html" class="logo d-flex align-items-center">
-              <span class="sitename"
-                ><img
-                  src="../assets/img/AIT.png"
-                  alt="Commercial, Work with top freelance software developers at Ankushinfotech. High-quality coding and secure applications delivered on time. Contact now,Discover how Ankushinfotech delivers top-tier freelance web development services. Get quality work, timely delivery, and scalable solutions today."
-              /></span>
+    <!-- Footer (Inline CSS Only with Dot Icons & Hover Fix) -->
+    <footer
+      class="pt-5 pb-4"
+      style="
+        background: #040711;
+        border-top: 1px solid rgba(148, 163, 184, 0.14);
+        color: #94a3b8;
+      "
+      aria-label="Site Footer"
+      itemscope
+      itemtype="https://schema.org/Organization"
+    >
+      <meta itemprop="name" content="Ankush Infotech" />
+      <meta itemprop="url" content="https://ankushinfotech.com" />
+
+      <div class="container">
+        <div class="row g-4 pb-4">
+          <!-- Brand & Office Summary -->
+          <div class="col-lg-4">
+            <a
+              class="brand-lockup mb-3"
+              href="index.html"
+              style="
+                display: inline-flex;
+                align-items: center;
+                gap: 10px;
+                text-decoration: none;
+              "
+            >
+              <div class="brand-logo-box">
+                <img
+                  src="assets/img/AIT.png"
+                  alt="Ankush Infotech Logo"
+                  width="36"
+                  height="36"
+                  loading="lazy"
+                  decoding="async"
+                  onerror="
+                    this.style.display = 'none';
+                    this.parentElement.innerHTML =
+                      '<span style=\'font-weight:800;color:#306ee0;font-size:1.1rem;\'>AIT</span>';
+                  "
+                />
+              </div>
+              <div class="brand-text-wrap">
+                <span class="brand-title">Ankush<span>Infotech</span></span>
+                <span class="brand-sub"
+                  >Web &bull; App &bull; AI &bull; SEO</span
+                >
+              </div>
             </a>
-            <div class="footer-contact pt-3">
-              <p>
-                Ankushinfotech creates fast, responsive, and mobile-optimized
-                websites. Engage users on all devices. Click to boost your
-                site’s performance.
-              </p>
-              <!-- <p>Kandivali West</p>
-              <p>Maharastra Mumbai 400067</p>
-              <p class="mt-3"><strong>Phone:</strong> <span>+91 7977114561</span></p>
-              <p><strong>Email:</strong> <span>contact.ankushinfotech@gmail.com</span></p> -->
-            </div>
-            <div class="social-links d-flex mt-4">
-              <a href="https://x.com/AnkuskShar78670"
-                ><i class="bi bi-twitter-x"></i
-              ></a>
-              <a href="https://www.facebook.com/share/18Q7cUYufJ/"
-                ><i class="bi bi-facebook"></i
-              ></a>
 
+            <p
+              class="small mb-3"
+              style="line-height: 1.7; max-width: 38ch"
+              itemprop="description"
+            >
+              Freelance web design, full-stack software engineering, mobile
+              applications, AI API integrations, and technical SEO serving
+              Mumbai, Maharashtra, and Pan-India.
+            </p>
+
+            <div class="d-flex flex-wrap align-items-center gap-2">
               <a
-                href="https://www.instagram.com/ankushinfotech?igsh=ZXlkeWN2ejJ6c2Jq"
-                ><i class="bi bi-instagram"></i
-              ></a>
+                href="https://twitter.com/AnkushInfoTech"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-icon-btn"
+                aria-label="Follow Ankush Infotech on X (Twitter)"
+                title="X (Twitter)"
+                itemprop="sameAs"
+                style="
+                  transition:
+                    color 0.25s ease,
+                    border-color 0.25s ease,
+                    transform 0.25s ease;
+                "
+                onmouseover="
+                  this.style.color = '#00d4ff';
+                  this.style.borderColor = 'rgba(56,189,248,0.5)';
+                  this.style.transform = 'translateY(-2px)';
+                "
+                onmouseout="
+                  this.style.color = '#cbd5e1';
+                  this.style.borderColor = 'rgba(148,163,184,0.16)';
+                  this.style.transform = 'translateY(0)';
+                "
+              >
+                <i class="bi bi-twitter-x" aria-hidden="true"></i>
+              </a>
               <a
-                href="https://www.linkedin.com/in/ankusk-infotech-0684543a8?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
-                ><i class="bi bi-linkedin"></i
-              ></a>
-              <a href="https://www.threads.com/@ankushinfotech"
-                ><i class="bi bi-threads"></i
-              ></a>
-              <a href="https://pin.it/4T5s6pSXy"
-                ><i class="bi bi-pinterest"></i
-              ></a>
-              <!-- <a href=""><i class="bi bi-pinterest"></i></a> -->
+                href="https://www.linkedin.com/in/ankusk-infotech-0684543a8"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-icon-btn"
+                aria-label="Connect with Ankush Infotech on LinkedIn"
+                title="LinkedIn"
+                itemprop="sameAs"
+                style="
+                  transition:
+                    color 0.25s ease,
+                    border-color 0.25s ease,
+                    transform 0.25s ease;
+                "
+                onmouseover="
+                  this.style.color = '#00d4ff';
+                  this.style.borderColor = 'rgba(56,189,248,0.5)';
+                  this.style.transform = 'translateY(-2px)';
+                "
+                onmouseout="
+                  this.style.color = '#cbd5e1';
+                  this.style.borderColor = 'rgba(148,163,184,0.16)';
+                  this.style.transform = 'translateY(0)';
+                "
+              >
+                <i class="bi bi-linkedin" aria-hidden="true"></i>
+              </a>
+              <a
+                href="https://www.facebook.com/share/1BrCzVtcso/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-icon-btn"
+                aria-label="Follow Ankush Infotech on Facebook"
+                title="Facebook"
+                itemprop="sameAs"
+                style="
+                  transition:
+                    color 0.25s ease,
+                    border-color 0.25s ease,
+                    transform 0.25s ease;
+                "
+                onmouseover="
+                  this.style.color = '#00d4ff';
+                  this.style.borderColor = 'rgba(56,189,248,0.5)';
+                  this.style.transform = 'translateY(-2px)';
+                "
+                onmouseout="
+                  this.style.color = '#cbd5e1';
+                  this.style.borderColor = 'rgba(148,163,184,0.16)';
+                  this.style.transform = 'translateY(0)';
+                "
+              >
+                <i class="bi bi-facebook" aria-hidden="true"></i>
+              </a>
+              <a
+                href="https://www.instagram.com/ankushinfotech"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-icon-btn"
+                aria-label="Follow Ankush Infotech on Instagram"
+                title="Instagram"
+                itemprop="sameAs"
+                style="
+                  transition:
+                    color 0.25s ease,
+                    border-color 0.25s ease,
+                    transform 0.25s ease;
+                "
+                onmouseover="
+                  this.style.color = '#00d4ff';
+                  this.style.borderColor = 'rgba(56,189,248,0.5)';
+                  this.style.transform = 'translateY(-2px)';
+                "
+                onmouseout="
+                  this.style.color = '#cbd5e1';
+                  this.style.borderColor = 'rgba(148,163,184,0.16)';
+                  this.style.transform = 'translateY(0)';
+                "
+              >
+                <i class="bi bi-instagram" aria-hidden="true"></i>
+              </a>
+              <a
+                href="https://www.threads.com/@ankushinfotech"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-icon-btn"
+                aria-label="Follow Ankush Infotech on Threads"
+                title="Threads"
+                itemprop="sameAs"
+                style="
+                  transition:
+                    color 0.25s ease,
+                    border-color 0.25s ease,
+                    transform 0.25s ease;
+                "
+                onmouseover="
+                  this.style.color = '#00d4ff';
+                  this.style.borderColor = 'rgba(56,189,248,0.5)';
+                  this.style.transform = 'translateY(-2px)';
+                "
+                onmouseout="
+                  this.style.color = '#cbd5e1';
+                  this.style.borderColor = 'rgba(148,163,184,0.16)';
+                  this.style.transform = 'translateY(0)';
+                "
+              >
+                <i class="bi bi-threads" aria-hidden="true"></i>
+              </a>
+              <a
+                href="https://pin.it/4T5s6pSXy"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-icon-btn"
+                aria-label="Follow Ankush Infotech on Pinterest"
+                title="Pinterest"
+                itemprop="sameAs"
+                style="
+                  transition:
+                    color 0.25s ease,
+                    border-color 0.25s ease,
+                    transform 0.25s ease;
+                "
+                onmouseover="
+                  this.style.color = '#00d4ff';
+                  this.style.borderColor = 'rgba(56,189,248,0.5)';
+                  this.style.transform = 'translateY(-2px)';
+                "
+                onmouseout="
+                  this.style.color = '#cbd5e1';
+                  this.style.borderColor = 'rgba(148,163,184,0.16)';
+                  this.style.transform = 'translateY(0)';
+                "
+              >
+                <i class="bi bi-pinterest" aria-hidden="true"></i>
+              </a>
             </div>
           </div>
 
-          <div class="col-lg-2 col-md-3 footer-links">
-            <h4>Quick Links</h4>
-            <ul>
-              <li>
-                <a href="../index.html"
-                  ><i class="bi bi-chevron-double-right"></i>Home</a
+          <!-- Quick Links -->
+          <div class="col-6 col-lg-2">
+            <h3
+              style="
+                color: #ffffff;
+                font-size: 0.9rem;
+                font-weight: 700;
+                letter-spacing: 0.05em;
+                text-transform: uppercase;
+                margin-bottom: 1.1rem;
+                line-height: 1.3;
+              "
+            >
+              Quick Links
+            </h3>
+            <ul
+              style="
+                list-style: none;
+                padding: 0;
+                margin: 0;
+                display: flex;
+                flex-direction: column;
+                gap: 0.65rem;
+                font-size: 0.9rem;
+                line-height: 1.5;
+              "
+            >
+              <li style="display: flex; align-items: center; gap: 0.45rem">
+                <span
+                  style="color: #00d4ff; font-size: 0.85rem; line-height: 1"
+                  aria-hidden="true"
+                  >&bull;</span
                 >
-              </li>
-              <li>
-                <a href="../pages/about.html"
-                  ><i class="bi bi-chevron-double-right"></i>About Us</a
-                >
-              </li>
-              <li>
-                <a href="../pages/portfollio.html"
-                  ><i class="bi bi-chevron-double-right"></i>Portfollio</a
-                >
-              </li>
-              <li>
-                <a href="../pages/contact.html"
-                  ><i class="bi bi-chevron-double-right"></i>Contact Us</a
-                >
-              </li>
-              <li>
-                <a href="../blog/blog.html"
-                  ><i class="bi bi-chevron-double-right"></i>Blog</a
-                >
-              </li>
-            </ul>
-          </div>
-
-          <div class="col-lg-2 col-md-3 footer-links">
-            <h4>Our Services</h4>
-            <ul>
-              <li>
-                <a href="../hire-freelance-software-development-in-mumbai.html"
-                  ><i class="bi bi-chevron-double-right"></i>Software
-                  Development</a
-                >
-              </li>
-              <li>
-                <a href="../freelance-mobile-application-development.html"
-                  ><i class="bi bi-chevron-double-right"></i>App Development</a
-                >
-              </li>
-              <li>
                 <a
-                  href="../hire-ui-ux-web-design-website-developer-in-maharastra.html"
-                  ><i class="bi bi-chevron-double-right"></i>UI/UX Designer</a
+                  href="../index.html"
+                  style="
+                    color: #cbd5e1;
+                    text-decoration: none;
+                    transition: color 0.25s ease;
+                  "
+                  onmouseover="this.style.color = '#00d4ff'"
+                  onmouseout="this.style.color = '#cbd5e1'"
+                  >Home</a
                 >
               </li>
-              <li>
-                <a href="../hire-freelance-seo-services.html"
-                  ><i class="bi bi-chevron-double-right"></i>SEO Experts</a
+              <li style="display: flex; align-items: center; gap: 0.45rem">
+                <span
+                  style="color: #00d4ff; font-size: 0.85rem; line-height: 1"
+                  aria-hidden="true"
+                  >&bull;</span
+                >
+                <a
+                  href="../pages/about.html"
+                  style="
+                    color: #cbd5e1;
+                    text-decoration: none;
+                    transition: color 0.25s ease;
+                  "
+                  onmouseover="this.style.color = '#00d4ff'"
+                  onmouseout="this.style.color = '#cbd5e1'"
+                  >About Us</a
+                >
+              </li>
+              <li style="display: flex; align-items: center; gap: 0.45rem">
+                <span
+                  style="color: #00d4ff; font-size: 0.85rem; line-height: 1"
+                  aria-hidden="true"
+                  >&bull;</span
+                >
+                <a
+                  href="../pages/portfollio.html"
+                  style="
+                    color: #cbd5e1;
+                    text-decoration: none;
+                    transition: color 0.25s ease;
+                  "
+                  onmouseover="this.style.color = '#00d4ff'"
+                  onmouseout="this.style.color = '#cbd5e1'"
+                  >Portfolio</a
+                >
+              </li>
+              <li style="display: flex; align-items: center; gap: 0.45rem">
+                <span
+                  style="color: #00d4ff; font-size: 0.85rem; line-height: 1"
+                  aria-hidden="true"
+                  >&bull;</span
+                >
+                <a
+                  href="../pages/contact.html"
+                  style="
+                    color: #cbd5e1;
+                    text-decoration: none;
+                    transition: color 0.25s ease;
+                  "
+                  onmouseover="this.style.color = '#00d4ff'"
+                  onmouseout="this.style.color = '#cbd5e1'"
+                  >Contact Us</a
+                >
+              </li>
+              <li style="display: flex; align-items: center; gap: 0.45rem">
+                <span
+                  style="color: #00d4ff; font-size: 0.85rem; line-height: 1"
+                  aria-hidden="true"
+                  >&bull;</span
+                >
+                <a
+                  href="../blog/blog.html"
+                  style="
+                    color: #cbd5e1;
+                    text-decoration: none;
+                    transition: color 0.25s ease;
+                  "
+                  onmouseover="this.style.color = '#00d4ff'"
+                  onmouseout="this.style.color = '#cbd5e1'"
+                  >Blog</a
+                >
+              </li>
+              <li style="display: flex; align-items: center; gap: 0.45rem">
+                <span
+                  style="color: #00d4ff; font-size: 0.85rem; line-height: 1"
+                  aria-hidden="true"
+                  >&bull;</span
+                >
+                <a
+                  href="../faq.html"
+                  style="
+                    color: #cbd5e1;
+                    text-decoration: none;
+                    transition: color 0.25s ease;
+                  "
+                  onmouseover="this.style.color = '#00d4ff'"
+                  onmouseout="this.style.color = '#cbd5e1'"
+                  >FAQ</a
                 >
               </li>
             </ul>
           </div>
 
-          <div class="col-lg-2 col-md-3 footer-links">
-            <h4>Company</h4>
-            <ul>
-              <li>
-                <a href="../pages/services.html"
-                  ><i class="bi bi-chevron-double-right"></i>More Service</a
+          <!-- Core Services -->
+          <div class="col-6 col-lg-3">
+            <h3
+              style="
+                color: #ffffff;
+                font-size: 0.9rem;
+                font-weight: 700;
+                letter-spacing: 0.05em;
+                text-transform: uppercase;
+                margin-bottom: 1.1rem;
+                line-height: 1.3;
+              "
+            >
+              Our Services
+            </h3>
+            <ul
+              style="
+                list-style: none;
+                padding: 0;
+                margin: 0;
+                display: flex;
+                flex-direction: column;
+                gap: 0.65rem;
+                font-size: 0.9rem;
+                line-height: 1.5;
+              "
+            >
+              <li style="display: flex; align-items: center; gap: 0.45rem">
+                <span
+                  style="color: #00d4ff; font-size: 0.85rem; line-height: 1"
+                  aria-hidden="true"
+                  >&bull;</span
                 >
+                <a
+                  href="../hire-freelance-website-development-navi-mumbai.html"
+                  style="
+                    color: #cbd5e1;
+                    text-decoration: none;
+                    transition: color 0.25s ease;
+                  "
+                  onmouseover="this.style.color = '#00d4ff'"
+                  onmouseout="this.style.color = '#cbd5e1'"
+                >
+                  Web Design &amp; Development
+                </a>
               </li>
-              <li>
-                <a href="../pages/database.html"
-                  ><i class="bi bi-chevron-double-right"></i>Technologies</a
+              <li style="display: flex; align-items: center; gap: 0.45rem">
+                <span
+                  style="color: #00d4ff; font-size: 0.85rem; line-height: 1"
+                  aria-hidden="true"
+                  >&bull;</span
                 >
+                <a
+                  href="../hire-freelance-software-development-in-mumbai.html"
+                  style="
+                    color: #cbd5e1;
+                    text-decoration: none;
+                    transition: color 0.25s ease;
+                  "
+                  onmouseover="this.style.color = '#00d4ff'"
+                  onmouseout="this.style.color = '#cbd5e1'"
+                >
+                  Custom Software &amp; APIs
+                </a>
               </li>
-              <li>
-                <a href="../freelancer-digital-marketing.html"
-                  ><i class="bi bi-chevron-double-right"></i>Digital
-                  Marketing</a
+              <li style="display: flex; align-items: center; gap: 0.45rem">
+                <span
+                  style="color: #00d4ff; font-size: 0.85rem; line-height: 1"
+                  aria-hidden="true"
+                  >&bull;</span
                 >
+                <a
+                  href="../freelance-mobile-application-development.html"
+                  style="
+                    color: #cbd5e1;
+                    text-decoration: none;
+                    transition: color 0.25s ease;
+                  "
+                  onmouseover="this.style.color = '#00d4ff'"
+                  onmouseout="this.style.color = '#cbd5e1'"
+                >
+                  Mobile App Development
+                </a>
               </li>
-              <li>
-                 <a href="../freelancer-IT-service.html"
-                  ><i class="bi bi-chevron-double-right"></i>AI Development Services</a
+              <li style="display: flex; align-items: center; gap: 0.45rem">
+                <span
+                  style="color: #00d4ff; font-size: 0.85rem; line-height: 1"
+                  aria-hidden="true"
+                  >&bull;</span
                 >
+                <a
+                  href="../freelancer-IT-service.html"
+                  style="
+                    color: #cbd5e1;
+                    text-decoration: none;
+                    transition: color 0.25s ease;
+                  "
+                  onmouseover="this.style.color = '#00d4ff'"
+                  onmouseout="this.style.color = '#cbd5e1'"
+                >
+                  AI &amp; LLM Integrations
+                </a>
+              </li>
+              <li style="display: flex; align-items: center; gap: 0.45rem">
+                <span
+                  style="color: #00d4ff; font-size: 0.85rem; line-height: 1"
+                  aria-hidden="true"
+                  >&bull;</span
+                >
+                <a
+                  href="../hire-freelance-seo-services.html"
+                  style="
+                    color: #cbd5e1;
+                    text-decoration: none;
+                    transition: color 0.25s ease;
+                  "
+                  onmouseover="this.style.color = '#00d4ff'"
+                  onmouseout="this.style.color = '#cbd5e1'"
+                >
+                  Technical &amp; Local SEO
+                </a>
+              </li>
+              <li style="display: flex; align-items: center; gap: 0.45rem">
+                <span
+                  style="color: #00d4ff; font-size: 0.85rem; line-height: 1"
+                  aria-hidden="true"
+                  >&bull;</span
+                >
+                <a
+                  href="../freelancer-digital-marketing.html"
+                  style="
+                    color: #cbd5e1;
+                    text-decoration: none;
+                    transition: color 0.25s ease;
+                  "
+                  onmouseover="this.style.color = '#00d4ff'"
+                  onmouseout="this.style.color = '#cbd5e1'"
+                >
+                  Digital Marketing &amp; PPC
+                </a>
               </li>
             </ul>
           </div>
 
-          <div class="col-lg-2 col-md-3 footer-links">
-            <h4>Contact Us</h4>
-            <!-- <p><i class="bi bi-geo-alt flex-shrink-0"></i> Maharastra Mumbai 400067</p>
-              <p class="mt-3"><strong><i class="bi bi-telephone flex-shrink-0"></i> </strong> <span>+91 7977114561</span></p>
-              <p><strong><i class="bi bi-envelope flex-shrink-0"></i> </strong> <span>contact.ankushinfotech@gmail.com</span></p> -->
-            <ul>
-              <li><a href="#">Location: Maharashtra, Mumbai 400067</a></li>
-              <li><a href="tel:+917977114561">Mobile: +91 7977114561</a></li>
-              <li>
-                <a href="mailto:contact.ankushinfotech@gmail.com"
-                  >Email: contact.ankushinfotech@gmail.com</a
+          <!-- Contact & Locations -->
+          <div class="col-lg-3">
+            <h3
+              style="
+                color: #ffffff;
+                font-size: 0.9rem;
+                font-weight: 700;
+                letter-spacing: 0.05em;
+                text-transform: uppercase;
+                margin-bottom: 1.1rem;
+                line-height: 1.3;
+              "
+            >
+              Offices &amp; Direct Contact
+            </h3>
+            <ul
+              style="
+                list-style: none;
+                padding: 0;
+                margin: 0;
+                display: flex;
+                flex-direction: column;
+                gap: 0.65rem;
+                font-size: 0.9rem;
+                line-height: 1.5;
+              "
+            >
+              <li
+                style="display: flex; align-items: flex-start; gap: 0.55rem"
+                itemprop="address"
+                itemscope
+                itemtype="https://schema.org/PostalAddress"
+              >
+                <i
+                  class="bi bi-geo-alt-fill text-info"
+                  style="flex-shrink: 0; margin-top: 0.18rem"
+                  aria-hidden="true"
+                ></i>
+                <span>
+                  <span itemprop="addressLocality">Mumbai</span>,
+                  <span itemprop="addressRegion">Maharashtra</span>
+                </span>
+              </li>
+              <li style="display: flex; align-items: flex-start; gap: 0.55rem">
+                <i
+                  class="bi bi-telephone-fill text-info"
+                  style="flex-shrink: 0; margin-top: 0.18rem"
+                  aria-hidden="true"
+                ></i>
+                <a
+                  href="tel:+917977114561"
+                  style="
+                    color: #cbd5e1;
+                    text-decoration: none;
+                    transition: color 0.25s ease;
+                  "
+                  onmouseover="this.style.color = '#00d4ff'"
+                  onmouseout="this.style.color = '#cbd5e1'"
+                  itemprop="telephone"
                 >
+                  +91-7977114561
+                </a>
+              </li>
+              <li style="display: flex; align-items: flex-start; gap: 0.55rem">
+                <i
+                  class="bi bi-envelope-fill text-info"
+                  style="flex-shrink: 0; margin-top: 0.18rem"
+                  aria-hidden="true"
+                ></i>
+                <a
+                  href="mailto:contact.ankushinfotech@gmail.com"
+                  style="
+                    color: #cbd5e1;
+                    text-decoration: none;
+                    font-size: 0.85rem;
+                    word-break: break-all;
+                    transition: color 0.25s ease;
+                  "
+                  onmouseover="this.style.color = '#00d4ff'"
+                  onmouseout="this.style.color = '#cbd5e1'"
+                  itemprop="email"
+                >
+                  contact.ankushinfotech@gmail.com
+                </a>
               </li>
             </ul>
           </div>
         </div>
-      </div>
 
-            <div class="container copyright text-center mt-4">
-        <p>
-          © 2026 <strong>Ankush Infotech.</strong> |
-          <strong class="sitename"></strong>All Rights Reserved.
-         
-        </p>
+        <!-- Bottom Copyright Bar -->
+        <div
+          class="pt-3 mt-2 d-flex flex-column flex-sm-row align-items-center justify-content-between gap-2 small"
+          style="border-top: 1px solid rgba(148, 163, 184, 0.14)"
+        >
+          <div>
+            &copy; <span id="footer-year">2026</span>
+            <strong>Ankush Infotech</strong>. All rights reserved.
+          </div>
+          <div class="text-secondary">
+            Mumbai &bull; Maharashtra &bull; Pan-India
+          </div>
+        </div>
       </div>
     </footer>
 
-    <!-- Scroll Top -->
+    <!-- Floating Call & WhatsApp -->
+    <div class="floating-cta">
+      <a
+        href="tel:+917977114561"
+        class="fab-circle"
+        style="background: #2563eb"
+        title="Call Ankush Infotech"
+      >
+        <i class="bi bi-telephone-fill"></i>
+      </a>
+      <a
+        href="https://wa.me/917977114561?text=Hello%20Ankush%20Infotech,%20I%20read%20your%20blog%20and%20want%20to%20connect."
+        target="_blank"
+        rel="noopener"
+        class="fab-circle"
+        style="background: #22c55e"
+        title="Chat on WhatsApp"
+      >
+        <i class="bi bi-whatsapp"></i>
+      </a>
+    </div>
 
-    <a
-      href="tel:+917977114561"
-      id="call-icon"
-      class="call-btn d-flex align-items-center justify-content-center btn btn-primary"
-    >
-      <i class="bi bi-telephone"></i>
-    </a>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+      document.getElementById("blogYear").textContent =
+        new Date().getFullYear();
 
-    <a
-      href="#"
-      id="scroll-top"
-      class="scroll-top d-flex align-items-center justify-content-center"
-      style="right: 30px"
-      ><i class="bi bi-arrow-clockwise"></i
-    ></a>
+      const filterButtons = document.querySelectorAll(".blog-filter-btn");
+      const postCards = document.querySelectorAll(".blog-post-card");
 
-    <!-- Vendor JS Files -->
-    <script src="../assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-    <script src="../assets/vendor/php-email-form/validate.js"></script>
-    <script src="../assets/vendor/aos/aos.js"></script>
-    <script src="../assets/vendor/glightbox/js/glightbox.min.js"></script>
-    <script src="../assets/vendor/purecounter/purecounter_vanilla.js"></script>
-    <script src="../assets/vendor/swiper/swiper-bundle.min.js"></script>
+      filterButtons.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const category = btn.getAttribute("data-filter");
 
-    <!-- Main JS File -->
-    <script src="../assets/js/main.js"></script>
-    <script src="../assets/js/preloader.js"></script>
-    <script src="../assets/js/disbleclick.js"></script>
-    <script src="../assets/js/whatsapp.js"></script>
-    <script src="../assets/js/faslloading.js"></script>
+          filterButtons.forEach((b) => {
+            b.classList.remove("btn-info", "fw-semibold");
+            b.classList.add("btn-outline-info");
+          });
+          btn.classList.remove("btn-outline-info");
+          btn.classList.add("btn-info", "fw-semibold");
+
+          postCards.forEach((card) => {
+            if (
+              category === "all" ||
+              card.getAttribute("data-category") === category
+            ) {
+              card.style.display = "";
+            } else {
+              card.style.display = "none";
+            }
+          });
+        });
+      });
+    </script>
   </body>
 </html>
